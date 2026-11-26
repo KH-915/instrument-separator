@@ -1,0 +1,113 @@
+{
+  "label": "htdemucs_ft/residual",
+  "adapter": "demucs",
+  "params": {
+    "model": "htdemucs_ft",
+    "method": "residual"
+  },
+  "rss_before_load_mb": 595.953125,
+  "stages": {
+    "model_loading": {
+      "name": "model_loading",
+      "status": "success",
+      "error": null,
+      "duration_s": 4.6797941,
+      "start_ns": 107921870860100,
+      "end_ns": 107926550654200,
+      "sub_durations_s": {
+        "model_loading": 4.6388516,
+        "model_initialization": 0.0408909
+      },
+      "sub_unavailable": {},
+      "info": {},
+      "n_chunks": 0,
+      "start_offset_s": 378.479783
+    },
+    "model_warmup": {
+      "name": "model_warmup",
+      "status": "success",
+      "error": null,
+      "duration_s": 22.7612976,
+      "start_ns": 107927280070600,
+      "end_ns": 107950041368200,
+      "sub_durations_s": {
+        "model_warmup": 22.7601336
+      },
+      "sub_unavailable": {},
+      "info": {},
+      "n_chunks": 0,
+      "start_offset_s": 383.8889935
+    }
+  },
+  "load_time_s": {
+    "value": 4.6797425,
+    "kind": "measured",
+    "unit": "s",
+    "definition": "model_loading + model_initialization"
+  },
+  "checkpoint_loading_memory_overhead_mb": {
+    "value": 497.6640625,
+    "kind": "measured",
+    "unit": "MB",
+    "note": "process RSS delta around load; allocator reuse can under-report"
+  },
+  "configuration": {
+    "model_name": "htdemucs_ft",
+    "architecture": "HTDemucs",
+    "model_family": "Demucs (Meta AI)",
+    "model_variant": "bag of 4 models",
+    "checkpoint_id": [
+      "04573f0d.safetensors",
+      "92cfc3b6.safetensors",
+      "d12395a8.safetensors",
+      "f7e0c4bc.safetensors"
+    ],
+    "parameters": 167937824,
+    "trainable_parameters": 167937824,
+    "precision": "FP32",
+    "execution_device": "cpu",
+    "batch_size": 1,
+    "segment_size_s": 7.8,
+    "chunk_size_s": null,
+    "overlap": 0.25,
+    "shifts": 0,
+    "inference_passes": 4,
+    "output_stems": [
+      "drums",
+      "bass",
+      "other",
+      "vocals",
+      "instrumental"
+    ],
+    "output_channels": 2,
+    "model_specific": {
+      "method": "residual",
+      "native_sample_rate": 44100,
+      "split": true,
+      "sources": [
+        "drums",
+        "bass",
+        "other",
+        "vocals"
+      ]
+    },
+    "model_file_size_bytes": 336101760,
+    "checkpoint_sha256": {
+      "04573f0d.safetensors": "68854b0d7c2b3274723b5761f6fd9f5aec5f1bcd3f0de7c1669546fdb7871b7c",
+      "92cfc3b6.safetensors": "a241863551f30d01c42bd7b97da40839922ead3acb0f1fcab25682f55b4eeb59",
+      "d12395a8.safetensors": "5b01a97567ae9a3178a6236fb520251045c03eb8834bc8c24a4eec11d6c8fb56",
+      "f7e0c4bc.safetensors": "2c85ab3c62dd6edd8e0b965e38b16fd1cdde357cc25de6b6bc9ce7c83f60925f"
+    },
+    "_unavailable": {
+      "chunk_size_s": "Demucs uses 'segment' (reported as segment_size_s); there is no separate chunk size"
+    }
+  },
+  "warmup_time_s": 22.7601336,
+  "runtime_used": {
+    "device": "cpu",
+    "threads": 4,
+    "precision": "FP32",
+    "backend": "PyTorch eager"
+  },
+  "status": "loaded"
+}

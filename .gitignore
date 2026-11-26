@@ -1,0 +1,16 @@
+# MUSDB18-HQ is non-commercial licensed: never commit it or audio derived from it
+data/
+work/
+*.wav
+*.mp3
+*.flac
+*.ogg
+*.aif
+*.aiff
+*.mid
+
+__pycache__/
+.pytest_cache/
+.backup_before_transpose/
+graphify-out/
+.impeccable/

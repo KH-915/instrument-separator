@@ -1,0 +1,110 @@
+{
+  "rubric": {
+    "scale": "1 (very poor) .. 5 (excellent); half points allowed",
+    "criteria": {
+      "vocal_leakage_suppression": "5 = no audible vocal (incl. backing vocals, reverb tails); 1 = lead vocal clearly audible",
+      "instrumental_detail": "5 = drums/bass/instruments fully intact; 1 = instruments hollow or missing",
+      "artifact_free": "5 = no audible artifacts (musical noise, warbling, pumping); 1 = distracting artifacts",
+      "overall_listening_quality": "5 = would use as a karaoke/backing track; 1 = unusable"
+    },
+    "protocol": "Blind (model names hidden), randomised order, same loudness-matched excerpt, headphones, >= 3 raters."
+  },
+  "ratings": [
+    {
+      "model": "htdemucs/direct",
+      "input": "AM Contra - Heart Peripheral",
+      "rater": "",
+      "file": "outputs\\htdemucs_direct\\AM_Contra_-_Heart_Peripheral\\rep1\\instrumental.wav",
+      "scores": {
+        "vocal_leakage_suppression": null,
+        "instrumental_detail": null,
+        "artifact_free": null,
+        "overall_listening_quality": null
+      }
+    },
+    {
+      "model": "htdemucs/direct",
+      "input": "Al James - Schoolboy Facination",
+      "rater": "",
+      "file": "outputs\\htdemucs_direct\\Al_James_-_Schoolboy_Facination\\rep1\\instrumental.wav",
+      "scores": {
+        "vocal_leakage_suppression": null,
+        "instrumental_detail": null,
+        "artifact_free": null,
+        "overall_listening_quality": null
+      }
+    },
+    {
+      "model": "htdemucs/residual",
+      "input": "AM Contra - Heart Peripheral",
+      "rater": "",
+      "file": "outputs\\htdemucs_residual\\AM_Contra_-_Heart_Peripheral\\rep1\\instrumental.wav",
+      "scores": {
+        "vocal_leakage_suppression": null,
+        "instrumental_detail": null,
+        "artifact_free": null,
+        "overall_listening_quality": null
+      }
+    },
+    {
+      "model": "htdemucs/residual",
+      "input": "Al James - Schoolboy Facination",
+      "rater": "",
+      "file": "outputs\\htdemucs_residual\\Al_James_-_Schoolboy_Facination\\rep1\\instrumental.wav",
+      "scores": {
+        "vocal_leakage_suppression": null,
+        "instrumental_detail": null,
+        "artifact_free": null,
+        "overall_listening_quality": null
+      }
+    },
+    {
+      "model": "htdemucs_ft/residual",
+      "input": "AM Contra - Heart Peripheral",
+      "rater": "",
+      "file": "outputs\\htdemucs_ft_residual\\AM_Contra_-_Heart_Peripheral\\rep1\\instrumental.wav",
+      "scores": {
+        "vocal_leakage_suppression": null,
+        "instrumental_detail": null,
+        "artifact_free": null,
+        "overall_listening_quality": null
+      }
+    },
+    {
+      "model": "htdemucs_ft/residual",
+      "input": "Al James - Schoolboy Facination",
+      "rater": "",
+      "file": "outputs\\htdemucs_ft_residual\\Al_James_-_Schoolboy_Facination\\rep1\\instrumental.wav",
+      "scores": {
+        "vocal_leakage_suppression": null,
+        "instrumental_detail": null,
+        "artifact_free": null,
+        "overall_listening_quality": null
+      }
+    },
+    {
+      "model": "center_cancel",
+      "input": "AM Contra - Heart Peripheral",
+      "rater": "",
+      "file": "outputs\\center_cancel\\AM_Contra_-_Heart_Peripheral\\rep1\\instrumental.wav",
+      "scores": {
+        "vocal_leakage_suppression": null,
+        "instrumental_detail": null,
+        "artifact_free": null,
+        "overall_listening_quality": null
+      }
+    },
+    {
+      "model": "center_cancel",
+      "input": "Al James - Schoolboy Facination",
+      "rater": "",
+      "file": "outputs\\center_cancel\\Al_James_-_Schoolboy_Facination\\rep1\\instrumental.wav",
+      "scores": {
+        "vocal_leakage_suppression": null,
+        "instrumental_detail": null,
+        "artifact_free": null,
+        "overall_listening_quality": null
+      }
+    }
+  ]
+}

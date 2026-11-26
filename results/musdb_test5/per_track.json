@@ -1,0 +1,1162 @@
+[
+  {
+    "track": "Al James - Schoolboy Facination",
+    "config": {
+      "model": "htdemucs",
+      "method": "direct",
+      "shifts": 0,
+      "overlap": 0.25,
+      "device": "auto"
+    },
+    "metrics": {
+      "inst_si_sdr": 12.299392163458947,
+      "inst_si_sdr_baseline_mixture": 1.5788250754787216,
+      "inst_sdr": 12.5463485766164,
+      "reconstruction_error_db": -12.546348571777344,
+      "inst_si_sdr_improvement": 10.720567087980225,
+      "sir_db": 23.225421855419043,
+      "sar_db": 12.691164989630959,
+      "sdr_bss_db": 12.304235453681517,
+      "vocal_leak_db": -23.757674688277906,
+      "vocal_gain": 0.07834359737599851,
+      "inst_gain": 0.940561847722922,
+      "vocal_leak_baseline_db": -1.6380824171001864,
+      "vocal_leak_reduction_db": 22.11959227117772,
+      "sir_improvement_db": 21.588270884641254,
+      "band_vocal_residual_db": {
+        "0-200Hz": -22.11992980851369,
+        "200-800Hz": -22.119929808513717,
+        "800-3000Hz": -22.119929808513717,
+        "3000-8000Hz": -22.119929808513717,
+        "8000-30000Hz": -22.119929808513717
+      },
+      "q_peak": 0.5659844279289246,
+      "q_rms_dbfs": -23.177624803104194,
+      "q_clipped_fraction": 0.0,
+      "q_has_nan": false,
+      "q_stereo_corr": 0.7193428142030144,
+      "side_mid_ratio_est": 0.1632629632949829,
+      "side_mid_ratio_ref": 0.1702544093132019,
+      "side_mid_delta_db": -0.18210693370753125,
+      "log_spectral_distance_db": 5.786838531494141,
+      "transient_corr": 0.9933209561368721,
+      "score": {
+        "P_instrument": 0.8552958129893072,
+        "P_vocal": 0.7557502354432795,
+        "P_artifact": 0.7115194164938493,
+        "Q": 0.7988884013738788
+      },
+      "length_match": true
+    },
+    "perf": {
+      "inference_s": 31.34252689999994,
+      "audio_s": 30.0,
+      "rtf": 1.0447508966666645,
+      "peak_vram_mb": 0.0,
+      "device": "cpu",
+      "cpu_percent_after_inference": 36.8
+    }
+  },
+  {
+    "track": "Al James - Schoolboy Facination",
+    "config": {
+      "model": "htdemucs",
+      "method": "residual",
+      "shifts": 0,
+      "overlap": 0.25,
+      "device": "auto"
+    },
+    "metrics": {
+      "inst_si_sdr": 12.323803721807066,
+      "inst_si_sdr_baseline_mixture": 1.5788250754787216,
+      "inst_sdr": 12.570505703721464,
+      "reconstruction_error_db": -12.570505142211914,
+      "inst_si_sdr_improvement": 10.744978646328343,
+      "sir_db": 23.129344125022193,
+      "sar_db": 12.726860531980659,
+      "sdr_bss_db": 12.328700503868543,
+      "vocal_leak_db": -23.640486347360742,
+      "vocal_gain": 0.07940775659282429,
+      "inst_gain": 0.9428506154279782,
+      "vocal_leak_baseline_db": -1.6380824171001864,
+      "vocal_leak_reduction_db": 22.002403930260556,
+      "sir_improvement_db": 21.492193154244404,
+      "band_vocal_residual_db": {
+        "0-200Hz": -22.002741467596323,
+        "200-800Hz": -22.00274146759635,
+        "800-3000Hz": -22.002741467596355,
+        "3000-8000Hz": -22.002741467596355,
+        "8000-30000Hz": -22.00274146759635
+      },
+      "q_peak": 0.5576460361480713,
+      "q_rms_dbfs": -23.1579214991543,
+      "q_clipped_fraction": 0.0,
+      "q_has_nan": false,
+      "q_stereo_corr": 0.7200401562016789,
+      "side_mid_ratio_est": 0.16280481219291687,
+      "side_mid_ratio_ref": 0.1702544093132019,
+      "side_mid_delta_db": -0.19431130600564697,
+      "log_spectral_distance_db": 4.856972694396973,
+      "transient_corr": 0.9934330960651145,
+      "score": {
+        "P_instrument": 0.8764572210706798,
+        "P_vocal": 0.7521958009213792,
+        "P_artifact": 0.7121143421996776,
+        "Q": 0.8083142921877742
+      },
+      "length_match": true
+    },
+    "perf": {
+      "inference_s": 31.34252689999994,
+      "audio_s": 30.0,
+      "rtf": 1.0447508966666645,
+      "peak_vram_mb": 0.0,
+      "device": "cpu",
+      "cpu_percent_after_inference": 0.0
+    }
+  },
+  {
+    "track": "Al James - Schoolboy Facination",
+    "config": {
+      "model": "htdemucs_ft",
+      "method": "direct",
+      "shifts": 0,
+      "overlap": 0.25,
+      "device": "auto"
+    },
+    "metrics": {
+      "inst_si_sdr": 12.109154137195063,
+      "inst_si_sdr_baseline_mixture": 1.5788250754787216,
+      "inst_sdr": 12.367203229402934,
+      "reconstruction_error_db": -12.367202758789062,
+      "inst_si_sdr_improvement": 10.53032906171634,
+      "sir_db": 23.527314855333525,
+      "sar_db": 12.458614136277404,
+      "sdr_bss_db": 12.113833628320641,
+      "vocal_leak_db": -24.078215682841254,
+      "vocal_gain": 0.07550513003540052,
+      "inst_gain": 0.9385446936530102,
+      "vocal_leak_baseline_db": -1.6380824171001864,
+      "vocal_leak_reduction_db": 22.440133265741068,
+      "sir_improvement_db": 21.890163884555736,
+      "band_vocal_residual_db": {
+        "0-200Hz": -22.440470803077616,
+        "200-800Hz": -22.440470803077645,
+        "800-3000Hz": -22.440470803077645,
+        "3000-8000Hz": -22.440470803077645,
+        "8000-30000Hz": -22.440470803077645
+      },
+      "q_peak": 0.5522065162658691,
+      "q_rms_dbfs": -23.18530405880415,
+      "q_clipped_fraction": 0.0,
+      "q_has_nan": false,
+      "q_stereo_corr": 0.7136539820294301,
+      "side_mid_ratio_est": 0.16710111498832703,
+      "side_mid_ratio_ref": 0.1702544093132019,
+      "side_mid_delta_db": -0.0811902049976422,
+      "log_spectral_distance_db": 5.729292392730713,
+      "transient_corr": 0.9921147374986888,
+      "score": {
+        "P_instrument": 0.8565436966022537,
+        "P_vocal": 0.7661241353512432,
+        "P_artifact": 0.7076435689379568,
+        "Q": 0.8025618310147554
+      },
+      "length_match": true
+    },
+    "perf": {
+      "inference_s": 108.60090900000068,
+      "audio_s": 30.0,
+      "rtf": 3.620030300000023,
+      "peak_vram_mb": 0.0,
+      "device": "cpu",
+      "cpu_percent_after_inference": 28.3
+    }
+  },
+  {
+    "track": "Al James - Schoolboy Facination",
+    "config": {
+      "model": "htdemucs_ft",
+      "method": "residual",
+      "shifts": 0,
+      "overlap": 0.25,
+      "device": "auto"
+    },
+    "metrics": {
+      "inst_si_sdr": 12.500041247722224,
+      "inst_si_sdr_baseline_mixture": 1.5788250754787216,
+      "inst_sdr": 12.736198989637774,
+      "reconstruction_error_db": -12.736198425292969,
+      "inst_si_sdr_improvement": 10.921216172243502,
+      "sir_db": 22.883910595774147,
+      "sar_db": 12.944827067143388,
+      "sdr_bss_db": 12.505076664181749,
+      "vocal_leak_db": -23.31659365559821,
+      "vocal_gain": 0.08242473531718623,
+      "inst_gain": 0.9514059146884304,
+      "vocal_leak_baseline_db": -1.6380824171001864,
+      "vocal_leak_reduction_db": 21.678511238498025,
+      "sir_improvement_db": 21.246759624996358,
+      "band_vocal_residual_db": {
+        "0-200Hz": -21.678848775833263,
+        "200-800Hz": -21.67884877583329,
+        "800-3000Hz": -21.67884877583329,
+        "3000-8000Hz": -21.67884877583329,
+        "8000-30000Hz": -21.67884877583329
+      },
+      "q_peak": 0.5677263736724854,
+      "q_rms_dbfs": -23.089168492458747,
+      "q_clipped_fraction": 0.0,
+      "q_has_nan": false,
+      "q_stereo_corr": 0.7180433760457222,
+      "side_mid_ratio_est": 0.16415484249591827,
+      "side_mid_ratio_ref": 0.1702544093132019,
+      "side_mid_delta_db": -0.15844669492809554,
+      "log_spectral_distance_db": 4.750565528869629,
+      "transient_corr": 0.9949670451890815,
+      "score": {
+        "P_instrument": 0.8844250269408781,
+        "P_vocal": 0.7427070305712029,
+        "P_artifact": 0.7157471177857231,
+        "Q": 0.8095220418382186
+      },
+      "length_match": true
+    },
+    "perf": {
+      "inference_s": 108.60090900000068,
+      "audio_s": 30.0,
+      "rtf": 3.620030300000023,
+      "peak_vram_mb": 0.0,
+      "device": "cpu",
+      "cpu_percent_after_inference": 0.0
+    }
+  },
+  {
+    "track": "AM Contra - Heart Peripheral",
+    "config": {
+      "model": "htdemucs",
+      "method": "direct",
+      "shifts": 0,
+      "overlap": 0.25,
+      "device": "auto"
+    },
+    "metrics": {
+      "inst_si_sdr": 24.15259189034314,
+      "inst_si_sdr_baseline_mixture": 9.49811615059469,
+      "inst_sdr": 24.14595047065209,
+      "reconstruction_error_db": -24.145950317382812,
+      "inst_si_sdr_improvement": 14.654475739748449,
+      "sir_db": 43.49345531203785,
+      "sar_db": 24.203588491925466,
+      "sdr_bss_db": 24.152550931827996,
+      "vocal_leak_db": -43.566405384600614,
+      "vocal_gain": 0.019791013620427986,
+      "inst_gain": 0.9916364829641758,
+      "vocal_leak_baseline_db": -9.496356980218936,
+      "vocal_leak_reduction_db": 34.07004840438168,
+      "sir_improvement_db": 33.99738630317678,
+      "band_vocal_residual_db": {
+        "0-200Hz": -34.07063924625544,
+        "200-800Hz": -34.07063924625561,
+        "800-3000Hz": -34.07063924625561,
+        "3000-8000Hz": -34.070639246255595,
+        "8000-30000Hz": -34.0706392462556
+      },
+      "q_peak": 0.5688207745552063,
+      "q_rms_dbfs": -21.617348523372595,
+      "q_clipped_fraction": 0.0,
+      "q_has_nan": false,
+      "q_stereo_corr": 0.8682943215802094,
+      "side_mid_ratio_est": 0.07049113512039185,
+      "side_mid_ratio_ref": 0.0726223811507225,
+      "side_mid_delta_db": -0.1293598040974474,
+      "log_spectral_distance_db": 4.645025730133057,
+      "transient_corr": 0.9976823502102823,
+      "score": {
+        "P_instrument": 0.9111891018485165,
+        "P_vocal": 1.0,
+        "P_artifact": 0.903393141532091,
+        "Q": 0.9411035221540719
+      },
+      "length_match": true
+    },
+    "perf": {
+      "inference_s": 25.719466499998816,
+      "audio_s": 30.0,
+      "rtf": 0.8573155499999605,
+      "peak_vram_mb": 0.0,
+      "device": "cpu",
+      "cpu_percent_after_inference": 42.0
+    }
+  },
+  {
+    "track": "AM Contra - Heart Peripheral",
+    "config": {
+      "model": "htdemucs",
+      "method": "residual",
+      "shifts": 0,
+      "overlap": 0.25,
+      "device": "auto"
+    },
+    "metrics": {
+      "inst_si_sdr": 25.549788103864287,
+      "inst_si_sdr_baseline_mixture": 9.49811615059469,
+      "inst_sdr": 25.559238531492397,
+      "reconstruction_error_db": -25.559236526489258,
+      "inst_si_sdr_improvement": 16.051671953269597,
+      "sir_db": 44.376608311570834,
+      "sar_db": 25.607183847143617,
+      "sdr_bss_db": 25.549751099569082,
+      "vocal_leak_db": -44.41211154189948,
+      "vocal_gain": 0.017954889215982175,
+      "inst_gain": 0.9959208818509135,
+      "vocal_leak_baseline_db": -9.496356980218936,
+      "vocal_leak_reduction_db": 34.915754561680544,
+      "sir_improvement_db": 34.880539302709764,
+      "band_vocal_residual_db": {
+        "0-200Hz": -34.91634540366918,
+        "200-800Hz": -34.91634540366939,
+        "800-3000Hz": -34.91634540366939,
+        "3000-8000Hz": -34.91634540366937,
+        "8000-30000Hz": -34.916345403669375
+      },
+      "q_peak": 0.5678834915161133,
+      "q_rms_dbfs": -21.584482813884648,
+      "q_clipped_fraction": 0.0,
+      "q_has_nan": false,
+      "q_stereo_corr": 0.8651867427416444,
+      "side_mid_ratio_est": 0.07228002697229385,
+      "side_mid_ratio_ref": 0.0726223811507225,
+      "side_mid_delta_db": -0.02052178551411108,
+      "log_spectral_distance_db": 2.931891441345215,
+      "transient_corr": 0.998082080943884,
+      "score": {
+        "P_instrument": 0.954758822172613,
+        "P_vocal": 1.0,
+        "P_artifact": 0.9267863974523936,
+        "Q": 0.9663973707041654
+      },
+      "length_match": true
+    },
+    "perf": {
+      "inference_s": 25.719466499998816,
+      "audio_s": 30.0,
+      "rtf": 0.8573155499999605,
+      "peak_vram_mb": 0.0,
+      "device": "cpu",
+      "cpu_percent_after_inference": 0.0
+    }
+  },
+  {
+    "track": "AM Contra - Heart Peripheral",
+    "config": {
+      "model": "htdemucs_ft",
+      "method": "direct",
+      "shifts": 0,
+      "overlap": 0.25,
+      "device": "auto"
+    },
+    "metrics": {
+      "inst_si_sdr": 22.12613801313686,
+      "inst_si_sdr_baseline_mixture": 9.49811615059469,
+      "inst_sdr": 22.111682155082196,
+      "reconstruction_error_db": -22.111682891845703,
+      "inst_si_sdr_improvement": 12.62802186254217,
+      "sir_db": 45.03110229712587,
+      "sar_db": 22.148544909060316,
+      "sdr_bss_db": 22.126103709851517,
+      "vocal_leak_db": -45.150683679652076,
+      "vocal_gain": 0.016491270789079405,
+      "inst_gain": 0.986327020632614,
+      "vocal_leak_baseline_db": -9.496356980218936,
+      "vocal_leak_reduction_db": 35.65432669943314,
+      "sir_improvement_db": 35.5350332882648,
+      "band_vocal_residual_db": {
+        "0-200Hz": -35.65491754154213,
+        "200-800Hz": -35.654917541542375,
+        "800-3000Hz": -35.654917541542375,
+        "3000-8000Hz": -35.65491754154235,
+        "8000-30000Hz": -35.65491754154236
+      },
+      "q_peak": 0.5571690797805786,
+      "q_rms_dbfs": -21.654111070723477,
+      "q_clipped_fraction": 0.0,
+      "q_has_nan": false,
+      "q_stereo_corr": 0.8704667282620105,
+      "side_mid_ratio_est": 0.06924719363451004,
+      "side_mid_ratio_ref": 0.0726223811507225,
+      "side_mid_delta_db": -0.20668306938993242,
+      "log_spectral_distance_db": 4.856738567352295,
+      "transient_corr": 0.9955424471617312,
+      "score": {
+        "P_instrument": 0.9026206679745122,
+        "P_vocal": 1.0,
+        "P_artifact": 0.8691424151510052,
+        "Q": 0.9316816962599068
+      },
+      "length_match": true
+    },
+    "perf": {
+      "inference_s": 110.49474940000073,
+      "audio_s": 30.0,
+      "rtf": 3.6831583133333576,
+      "peak_vram_mb": 0.0,
+      "device": "cpu",
+      "cpu_percent_after_inference": 40.2
+    }
+  },
+  {
+    "track": "AM Contra - Heart Peripheral",
+    "config": {
+      "model": "htdemucs_ft",
+      "method": "residual",
+      "shifts": 0,
+      "overlap": 0.25,
+      "device": "auto"
+    },
+    "metrics": {
+      "inst_si_sdr": 25.729880122993762,
+      "inst_si_sdr_baseline_mixture": 9.49811615059469,
+      "inst_sdr": 25.740391834962804,
+      "reconstruction_error_db": -25.740392684936523,
+      "inst_si_sdr_improvement": 16.231763972399072,
+      "sir_db": 44.5189807963105,
+      "sar_db": 25.787774307533947,
+      "sdr_bss_db": 25.729843719593926,
+      "vocal_leak_db": -44.5492953782042,
+      "vocal_gain": 0.017673539627354885,
+      "inst_gain": 0.9965159880847175,
+      "vocal_leak_baseline_db": -9.496356980218936,
+      "vocal_leak_reduction_db": 35.052938397985265,
+      "sir_improvement_db": 35.02291178744943,
+      "band_vocal_residual_db": {
+        "0-200Hz": -35.053529239994745,
+        "200-800Hz": -35.05352923999495,
+        "800-3000Hz": -35.05352923999495,
+        "3000-8000Hz": -35.05352923999494,
+        "8000-30000Hz": -35.053529239994944
+      },
+      "q_peak": 0.5679002404212952,
+      "q_rms_dbfs": -21.57978531704414,
+      "q_clipped_fraction": 0.0,
+      "q_has_nan": false,
+      "q_stereo_corr": 0.8651379105735912,
+      "side_mid_ratio_est": 0.07230808585882187,
+      "side_mid_ratio_ref": 0.0726223811507225,
+      "side_mid_delta_db": -0.018836194702394136,
+      "log_spectral_distance_db": 2.7372403144836426,
+      "transient_corr": 0.9982481506618484,
+      "score": {
+        "P_instrument": 0.9592944617994463,
+        "P_vocal": 1.0,
+        "P_artifact": 0.9297962384588991,
+        "Q": 0.969116666668558
+      },
+      "length_match": true
+    },
+    "perf": {
+      "inference_s": 110.49474940000073,
+      "audio_s": 30.0,
+      "rtf": 3.6831583133333576,
+      "peak_vram_mb": 0.0,
+      "device": "cpu",
+      "cpu_percent_after_inference": 0.0
+    }
+  },
+  {
+    "track": "Angels In Amplifiers - I'm Alright",
+    "config": {
+      "model": "htdemucs",
+      "method": "direct",
+      "shifts": 0,
+      "overlap": 0.25,
+      "device": "auto"
+    },
+    "metrics": {
+      "inst_si_sdr": 17.537889484978454,
+      "inst_si_sdr_baseline_mixture": 5.274293990256016,
+      "inst_sdr": 17.607707891452584,
+      "reconstruction_error_db": -17.607707977294922,
+      "inst_si_sdr_improvement": 12.263595494722438,
+      "sir_db": 31.28794135700792,
+      "sar_db": 17.72778906351534,
+      "sdr_bss_db": 17.537468593682377,
+      "vocal_leak_db": -31.48339464594276,
+      "vocal_gain": 0.04888096007185022,
+      "inst_gain": 0.9777488989295671,
+      "vocal_leak_baseline_db": -5.266542411797973,
+      "vocal_leak_reduction_db": 26.21685223414479,
+      "sir_improvement_db": 26.02206161988086,
+      "band_vocal_residual_db": {
+        "0-200Hz": -26.217205453913945,
+        "200-800Hz": -26.217205453913948,
+        "800-3000Hz": -26.217205453913948,
+        "3000-8000Hz": -26.217205453913948,
+        "8000-30000Hz": -26.217205453913948
+      },
+      "q_peak": 0.6855809688568115,
+      "q_rms_dbfs": -21.18297048937749,
+      "q_clipped_fraction": 0.0,
+      "q_has_nan": false,
+      "q_stereo_corr": 0.5797343865198096,
+      "side_mid_ratio_est": 0.2663789987564087,
+      "side_mid_ratio_ref": 0.27068549394607544,
+      "side_mid_delta_db": -0.06965000324899456,
+      "log_spectral_distance_db": 4.351166725158691,
+      "transient_corr": 0.9902852506352298,
+      "score": {
+        "P_instrument": 0.9185063490728563,
+        "P_vocal": 0.9369475372357465,
+        "P_artifact": 0.795463151058589,
+        "Q": 0.9065042852277276
+      },
+      "length_match": true
+    },
+    "perf": {
+      "inference_s": 26.047807599999942,
+      "audio_s": 30.0,
+      "rtf": 0.8682602533333313,
+      "peak_vram_mb": 0.0,
+      "device": "cpu",
+      "cpu_percent_after_inference": 40.1
+    }
+  },
+  {
+    "track": "Angels In Amplifiers - I'm Alright",
+    "config": {
+      "model": "htdemucs",
+      "method": "residual",
+      "shifts": 0,
+      "overlap": 0.25,
+      "device": "auto"
+    },
+    "metrics": {
+      "inst_si_sdr": 17.746774110123617,
+      "inst_si_sdr_baseline_mixture": 5.274293990256016,
+      "inst_sdr": 17.818552218539253,
+      "reconstruction_error_db": -17.818552017211914,
+      "inst_si_sdr_improvement": 12.472480119867601,
+      "sir_db": 31.554969765111018,
+      "sar_db": 17.933952832000497,
+      "sdr_bss_db": 17.74636595123012,
+      "vocal_leak_db": -31.713107292742137,
+      "vocal_gain": 0.04760516721416305,
+      "inst_gain": 0.9819584769483537,
+      "vocal_leak_baseline_db": -5.266542411797973,
+      "vocal_leak_reduction_db": 26.446564880944166,
+      "sir_improvement_db": 26.289090027983956,
+      "band_vocal_residual_db": {
+        "0-200Hz": -26.44691810071492,
+        "200-800Hz": -26.446918100714928,
+        "800-3000Hz": -26.446918100714928,
+        "3000-8000Hz": -26.446918100714928,
+        "8000-30000Hz": -26.446918100714928
+      },
+      "q_peak": 0.7039794921875,
+      "q_rms_dbfs": -21.1492012840298,
+      "q_clipped_fraction": 0.0,
+      "q_has_nan": false,
+      "q_stereo_corr": 0.5800022997538764,
+      "side_mid_ratio_est": 0.26615798473358154,
+      "side_mid_ratio_ref": 0.27068549394607544,
+      "side_mid_delta_db": -0.07325482991785395,
+      "log_spectral_distance_db": 3.192908763885498,
+      "transient_corr": 0.9912258751280483,
+      "score": {
+        "P_instrument": 0.9449153486592492,
+        "P_vocal": 0.9407760813490694,
+        "P_artifact": 0.798899213866675,
+        "Q": 0.9215641848818001
+      },
+      "length_match": true
+    },
+    "perf": {
+      "inference_s": 26.047807599999942,
+      "audio_s": 30.0,
+      "rtf": 0.8682602533333313,
+      "peak_vram_mb": 0.0,
+      "device": "cpu",
+      "cpu_percent_after_inference": 0.0
+    }
+  },
+  {
+    "track": "Angels In Amplifiers - I'm Alright",
+    "config": {
+      "model": "htdemucs_ft",
+      "method": "direct",
+      "shifts": 0,
+      "overlap": 0.25,
+      "device": "auto"
+    },
+    "metrics": {
+      "inst_si_sdr": 17.1819037044297,
+      "inst_si_sdr_baseline_mixture": 5.274293990256016,
+      "inst_sdr": 17.25820965573808,
+      "reconstruction_error_db": -17.258209228515625,
+      "inst_si_sdr_improvement": 11.907609714173685,
+      "sir_db": 31.649325762022308,
+      "sar_db": 17.34255145824059,
+      "sdr_bss_db": 17.181500029334508,
+      "vocal_leak_db": -31.859174008102467,
+      "vocal_gain": 0.04681130615224327,
+      "inst_gain": 0.9761298365537535,
+      "vocal_leak_baseline_db": -5.266542411797973,
+      "vocal_leak_reduction_db": 26.592631596304493,
+      "sir_improvement_db": 26.383446024895246,
+      "band_vocal_residual_db": {
+        "0-200Hz": -26.59298481607632,
+        "200-800Hz": -26.592984816076324,
+        "800-3000Hz": -26.592984816076324,
+        "3000-8000Hz": -26.592984816076324,
+        "8000-30000Hz": -26.592984816076324
+      },
+      "q_peak": 0.723129153251648,
+      "q_rms_dbfs": -21.190960144837852,
+      "q_clipped_fraction": 0.0,
+      "q_has_nan": false,
+      "q_stereo_corr": 0.5738287520355889,
+      "side_mid_ratio_est": 0.27112245559692383,
+      "side_mid_ratio_ref": 0.27068549394607544,
+      "side_mid_delta_db": 0.007005067939679058,
+      "log_spectral_distance_db": 4.149249076843262,
+      "transient_corr": 0.9900336837632268,
+      "score": {
+        "P_instrument": 0.9237179028330765,
+        "P_vocal": 0.9432105266050749,
+        "P_artifact": 0.7890425243040098,
+        "Q": 0.9103390143739158
+      },
+      "length_match": true
+    },
+    "perf": {
+      "inference_s": 108.00928920000297,
+      "audio_s": 30.0,
+      "rtf": 3.600309640000099,
+      "peak_vram_mb": 0.0,
+      "device": "cpu",
+      "cpu_percent_after_inference": 39.5
+    }
+  },
+  {
+    "track": "Angels In Amplifiers - I'm Alright",
+    "config": {
+      "model": "htdemucs_ft",
+      "method": "residual",
+      "shifts": 0,
+      "overlap": 0.25,
+      "device": "auto"
+    },
+    "metrics": {
+      "inst_si_sdr": 18.129041361256753,
+      "inst_si_sdr_baseline_mixture": 5.274293990256016,
+      "inst_sdr": 18.19481482909584,
+      "reconstruction_error_db": -18.194814682006836,
+      "inst_si_sdr_improvement": 12.854747371000737,
+      "sir_db": 32.95183888411052,
+      "sar_db": 18.276347034916526,
+      "sdr_bss_db": 18.128693869264133,
+      "vocal_leak_db": -33.09675223203804,
+      "vocal_gain": 0.04059493477965382,
+      "inst_gain": 0.9834546375191194,
+      "vocal_leak_baseline_db": -5.266542411797973,
+      "vocal_leak_reduction_db": 27.83020982024007,
+      "sir_improvement_db": 27.68595914698346,
+      "band_vocal_residual_db": {
+        "0-200Hz": -27.830563040022497,
+        "200-800Hz": -27.830563040022508,
+        "800-3000Hz": -27.830563040022508,
+        "3000-8000Hz": -27.830563040022508,
+        "8000-30000Hz": -27.830563040022508
+      },
+      "q_peak": 0.7049964666366577,
+      "q_rms_dbfs": -21.14208762120547,
+      "q_clipped_fraction": 0.0,
+      "q_has_nan": false,
+      "q_stereo_corr": 0.5810677171616518,
+      "side_mid_ratio_est": 0.2653124928474426,
+      "side_mid_ratio_ref": 0.27068549394607544,
+      "side_mid_delta_db": -0.08707282304301128,
+      "log_spectral_distance_db": 3.0575337409973145,
+      "transient_corr": 0.9928618689244028,
+      "score": {
+        "P_instrument": 0.9478253024604302,
+        "P_vocal": 0.9638368303373346,
+        "P_artifact": 0.8046057839152754,
+        "Q": 0.9319464094355735
+      },
+      "length_match": true
+    },
+    "perf": {
+      "inference_s": 108.00928920000297,
+      "audio_s": 30.0,
+      "rtf": 3.600309640000099,
+      "peak_vram_mb": 0.0,
+      "device": "cpu",
+      "cpu_percent_after_inference": 0.0
+    }
+  },
+  {
+    "track": "Arise - Run Run Run",
+    "config": {
+      "model": "htdemucs",
+      "method": "direct",
+      "shifts": 0,
+      "overlap": 0.25,
+      "device": "auto"
+    },
+    "metrics": {
+      "inst_si_sdr": 20.312337183413064,
+      "inst_si_sdr_baseline_mixture": 7.619921362398935,
+      "inst_sdr": 20.307567946583944,
+      "reconstruction_error_db": -20.307567596435547,
+      "inst_si_sdr_improvement": 12.69241582101413,
+      "sir_db": 33.77334247489082,
+      "sar_db": 20.51381625175116,
+      "sdr_bss_db": 20.31173329708706,
+      "vocal_leak_db": -33.94033776390145,
+      "vocal_gain": 0.04823379538965085,
+      "inst_gain": 0.9809575984303556,
+      "vocal_leak_baseline_db": -7.607896100594535,
+      "vocal_leak_reduction_db": 26.332441663306913,
+      "sir_improvement_db": 26.165694649562383,
+      "band_vocal_residual_db": {
+        "0-200Hz": -26.332971265012585,
+        "200-800Hz": -26.33297126501269,
+        "800-3000Hz": -26.33297126501269,
+        "3000-8000Hz": -26.332971265012688,
+        "8000-30000Hz": -26.33297126501268
+      },
+      "q_peak": 0.8338567018508911,
+      "q_rms_dbfs": -17.28336362493992,
+      "q_clipped_fraction": 0.0,
+      "q_has_nan": false,
+      "q_stereo_corr": 0.8811482082738425,
+      "side_mid_ratio_est": 0.06578158587217331,
+      "side_mid_ratio_ref": 0.06739063560962677,
+      "side_mid_delta_db": -0.10495213211081053,
+      "log_spectral_distance_db": 4.831039905548096,
+      "transient_corr": 0.997712635443242,
+      "score": {
+        "P_instrument": 0.9079860645937367,
+        "P_vocal": 0.9388740277217819,
+        "P_artifact": 0.841896937529186,
+        "Q": 0.9088834826288699
+      },
+      "length_match": true
+    },
+    "perf": {
+      "inference_s": 26.218600100000913,
+      "audio_s": 30.0,
+      "rtf": 0.8739533366666971,
+      "peak_vram_mb": 0.0,
+      "device": "cpu",
+      "cpu_percent_after_inference": 40.4
+    }
+  },
+  {
+    "track": "Arise - Run Run Run",
+    "config": {
+      "model": "htdemucs",
+      "method": "residual",
+      "shifts": 0,
+      "overlap": 0.25,
+      "device": "auto"
+    },
+    "metrics": {
+      "inst_si_sdr": 20.808546717282503,
+      "inst_si_sdr_baseline_mixture": 7.619921362398935,
+      "inst_sdr": 20.8444407234991,
+      "reconstruction_error_db": -20.844440460205078,
+      "inst_si_sdr_improvement": 13.18862535488357,
+      "sir_db": 31.678393624416906,
+      "sar_db": 21.181518724730918,
+      "sdr_bss_db": 20.80777690439607,
+      "vocal_leak_db": -31.752117739777027,
+      "vocal_gain": 0.06205295075034733,
+      "inst_gain": 0.9915481172458329,
+      "vocal_leak_baseline_db": -7.607896100594535,
+      "vocal_leak_reduction_db": 24.144221639182494,
+      "sir_improvement_db": 24.07074579908847,
+      "band_vocal_residual_db": {
+        "0-200Hz": -24.14475124087985,
+        "200-800Hz": -24.14475124087991,
+        "800-3000Hz": -24.14475124087991,
+        "3000-8000Hz": -24.144751240879906,
+        "8000-30000Hz": -24.1447512408799
+      },
+      "q_peak": 0.833914577960968,
+      "q_rms_dbfs": -17.19425417282053,
+      "q_clipped_fraction": 0.0,
+      "q_has_nan": false,
+      "q_stereo_corr": 0.8780053471233176,
+      "side_mid_ratio_est": 0.06767169386148453,
+      "side_mid_ratio_ref": 0.06739063560962677,
+      "side_mid_delta_db": 0.018074947228267482,
+      "log_spectral_distance_db": 3.481552839279175,
+      "transient_corr": 0.99815742274287,
+      "score": {
+        "P_instrument": 0.9423873047191039,
+        "P_vocal": 0.9024036939863749,
+        "P_artifact": 0.8530253120788487,
+        "Q": 0.9149887420666104
+      },
+      "length_match": true
+    },
+    "perf": {
+      "inference_s": 26.218600100000913,
+      "audio_s": 30.0,
+      "rtf": 0.8739533366666971,
+      "peak_vram_mb": 0.0,
+      "device": "cpu",
+      "cpu_percent_after_inference": 0.0
+    }
+  },
+  {
+    "track": "Arise - Run Run Run",
+    "config": {
+      "model": "htdemucs_ft",
+      "method": "direct",
+      "shifts": 0,
+      "overlap": 0.25,
+      "device": "auto"
+    },
+    "metrics": {
+      "inst_si_sdr": 16.49864581591411,
+      "inst_si_sdr_baseline_mixture": 7.619921362398935,
+      "inst_sdr": 16.56235740100086,
+      "reconstruction_error_db": -16.56235694885254,
+      "inst_si_sdr_improvement": 8.878724453515176,
+      "sir_db": 35.131109277462286,
+      "sar_db": 16.559369973800393,
+      "sdr_bss_db": 16.498130551778658,
+      "vocal_leak_db": -35.437332643171196,
+      "vocal_gain": 0.040597724565949914,
+      "inst_gain": 0.9653589596961906,
+      "vocal_leak_baseline_db": -7.607896100594535,
+      "vocal_leak_reduction_db": 27.829436542576662,
+      "sir_improvement_db": 27.52346145213385,
+      "band_vocal_residual_db": {
+        "0-200Hz": -27.829966144290985,
+        "200-800Hz": -27.82996614429113,
+        "800-3000Hz": -27.82996614429113,
+        "3000-8000Hz": -27.829966144291127,
+        "8000-30000Hz": -27.829966144291113
+      },
+      "q_peak": 0.8201490640640259,
+      "q_rms_dbfs": -17.36672455442808,
+      "q_clipped_fraction": 0.0,
+      "q_has_nan": false,
+      "q_stereo_corr": 0.8909039532286238,
+      "side_mid_ratio_est": 0.06033840402960777,
+      "side_mid_ratio_ref": 0.06739063560962677,
+      "side_mid_delta_db": -0.48005733699058106,
+      "log_spectral_distance_db": 5.184387683868408,
+      "transient_corr": 0.9960887309864286,
+      "score": {
+        "P_instrument": 0.8188934997323141,
+        "P_vocal": 0.9638239423762778,
+        "P_artifact": 0.7759894995633398,
+        "Q": 0.8631835546323552
+      },
+      "length_match": true
+    },
+    "perf": {
+      "inference_s": 107.09783180000522,
+      "audio_s": 30.0,
+      "rtf": 3.5699277266668408,
+      "peak_vram_mb": 0.0,
+      "device": "cpu",
+      "cpu_percent_after_inference": 42.2
+    }
+  },
+  {
+    "track": "Arise - Run Run Run",
+    "config": {
+      "model": "htdemucs_ft",
+      "method": "residual",
+      "shifts": 0,
+      "overlap": 0.25,
+      "device": "auto"
+    },
+    "metrics": {
+      "inst_si_sdr": 21.635638462678543,
+      "inst_si_sdr_baseline_mixture": 7.619921362398935,
+      "inst_sdr": 21.66513271500175,
+      "reconstruction_error_db": -21.665132522583008,
+      "inst_si_sdr_improvement": 14.015717100279609,
+      "sir_db": 36.23420095865211,
+      "sar_db": 21.789510875229325,
+      "sdr_bss_db": 21.63518352613144,
+      "vocal_leak_db": -36.28911816895687,
+      "vocal_gain": 0.0368054741120688,
+      "inst_gain": 0.9936973679455704,
+      "vocal_leak_baseline_db": -7.607896100594535,
+      "vocal_leak_reduction_db": 28.681222068362334,
+      "sir_improvement_db": 28.626553133323675,
+      "band_vocal_residual_db": {
+        "0-200Hz": -28.6817516700831,
+        "200-800Hz": -28.681751670083276,
+        "800-3000Hz": -28.681751670083276,
+        "3000-8000Hz": -28.681751670083266,
+        "8000-30000Hz": -28.68175167008325
+      },
+      "q_peak": 0.8465967178344727,
+      "q_rms_dbfs": -17.181964532766962,
+      "q_clipped_fraction": 0.0,
+      "q_has_nan": false,
+      "q_stereo_corr": 0.8772665039483253,
+      "side_mid_ratio_est": 0.06807807832956314,
+      "side_mid_ratio_ref": 0.06739063560962677,
+      "side_mid_delta_db": 0.04407735682897426,
+      "log_spectral_distance_db": 3.43760085105896,
+      "transient_corr": 0.9989785283553522,
+      "score": {
+        "P_instrument": 0.9425080562120484,
+        "P_vocal": 0.9780203678060388,
+        "P_artifact": 0.8631585145871554,
+        "Q": 0.9430349340262111
+      },
+      "length_match": true
+    },
+    "perf": {
+      "inference_s": 107.09783180000522,
+      "audio_s": 30.0,
+      "rtf": 3.5699277266668408,
+      "peak_vram_mb": 0.0,
+      "device": "cpu",
+      "cpu_percent_after_inference": 0.0
+    }
+  },
+  {
+    "track": "Ben Carrigan - We'll Talk About It All Tonight",
+    "config": {
+      "model": "htdemucs",
+      "method": "direct",
+      "shifts": 0,
+      "overlap": 0.25,
+      "device": "auto"
+    },
+    "metrics": {
+      "inst_si_sdr": 18.53108368012215,
+      "inst_si_sdr_baseline_mixture": 9.418853852322888,
+      "inst_sdr": 18.589949723859437,
+      "reconstruction_error_db": -18.589950561523438,
+      "inst_si_sdr_improvement": 9.112229827799263,
+      "sir_db": 25.01579165190801,
+      "sar_db": 19.64244930321691,
+      "sdr_bss_db": 18.525356940769754,
+      "vocal_leak_db": -25.122520093643864,
+      "vocal_gain": 0.16333133013322698,
+      "inst_gain": 0.9877876179341152,
+      "vocal_leak_baseline_db": -9.385147126693877,
+      "vocal_leak_reduction_db": 15.737372966949987,
+      "sir_improvement_db": 15.631293426522852,
+      "band_vocal_residual_db": {
+        "0-200Hz": -15.738610022486725,
+        "200-800Hz": -15.738610022486728,
+        "800-3000Hz": -15.738610022486728,
+        "3000-8000Hz": -15.738610022486728,
+        "8000-30000Hz": -15.738610022486725
+      },
+      "q_peak": 0.5920866131782532,
+      "q_rms_dbfs": -26.663096836570293,
+      "q_clipped_fraction": 0.0,
+      "q_has_nan": false,
+      "q_stereo_corr": 0.8811302791517854,
+      "side_mid_ratio_est": 0.0635007694363594,
+      "side_mid_ratio_ref": 0.0649605244398117,
+      "side_mid_delta_db": -0.09870534728252021,
+      "log_spectral_distance_db": 2.804903745651245,
+      "transient_corr": 0.9876110044355844,
+      "score": {
+        "P_instrument": 0.8916076100440504,
+        "P_vocal": 0.6792194103142999,
+        "P_artifact": 0.8273741550536151,
+        "Q": 0.8076367218900724
+      },
+      "length_match": true
+    },
+    "perf": {
+      "inference_s": 24.749677200001315,
+      "audio_s": 30.0,
+      "rtf": 0.8249892400000438,
+      "peak_vram_mb": 0.0,
+      "device": "cpu",
+      "cpu_percent_after_inference": 39.2
+    }
+  },
+  {
+    "track": "Ben Carrigan - We'll Talk About It All Tonight",
+    "config": {
+      "model": "htdemucs",
+      "method": "residual",
+      "shifts": 0,
+      "overlap": 0.25,
+      "device": "auto"
+    },
+    "metrics": {
+      "inst_si_sdr": 18.633572875880258,
+      "inst_si_sdr_baseline_mixture": 9.418853852322888,
+      "inst_sdr": 18.68553857722244,
+      "reconstruction_error_db": -18.68553924560547,
+      "inst_si_sdr_improvement": 9.21471902355737,
+      "sir_db": 25.061142861447006,
+      "sar_db": 19.761501621587637,
+      "sdr_bss_db": 18.62787357726412,
+      "vocal_leak_db": -25.14380450864914,
+      "vocal_gain": 0.16293158341370464,
+      "inst_gain": 0.9905283673486138,
+      "vocal_leak_baseline_db": -9.385147126693877,
+      "vocal_leak_reduction_db": 15.758657381955263,
+      "sir_improvement_db": 15.676644636061848,
+      "band_vocal_residual_db": {
+        "0-200Hz": -15.759894437492122,
+        "200-800Hz": -15.759894437492123,
+        "800-3000Hz": -15.759894437492123,
+        "3000-8000Hz": -15.759894437492123,
+        "8000-30000Hz": -15.759894437492122
+      },
+      "q_peak": 0.5927237868309021,
+      "q_rms_dbfs": -26.64045974741218,
+      "q_clipped_fraction": 0.0,
+      "q_has_nan": false,
+      "q_stereo_corr": 0.8816088025192533,
+      "side_mid_ratio_est": 0.0632316917181015,
+      "side_mid_ratio_ref": 0.0649605244398117,
+      "side_mid_delta_db": -0.11714721175709109,
+      "log_spectral_distance_db": 1.7577643394470215,
+      "transient_corr": 0.9883273921670742,
+      "score": {
+        "P_instrument": 0.9169521104037209,
+        "P_vocal": 0.6803300040567045,
+        "P_artifact": 0.8293583603597939,
+        "Q": 0.8209953106756761
+      },
+      "length_match": true
+    },
+    "perf": {
+      "inference_s": 24.749677200001315,
+      "audio_s": 30.0,
+      "rtf": 0.8249892400000438,
+      "peak_vram_mb": 0.0,
+      "device": "cpu",
+      "cpu_percent_after_inference": 0.0
+    }
+  },
+  {
+    "track": "Ben Carrigan - We'll Talk About It All Tonight",
+    "config": {
+      "model": "htdemucs_ft",
+      "method": "direct",
+      "shifts": 0,
+      "overlap": 0.25,
+      "device": "auto"
+    },
+    "metrics": {
+      "inst_si_sdr": 18.70606032883616,
+      "inst_si_sdr_baseline_mixture": 9.418853852322888,
+      "inst_sdr": 18.76049184098217,
+      "reconstruction_error_db": -18.7604923248291,
+      "inst_si_sdr_improvement": 9.287206476513271,
+      "sir_db": 27.09638651667941,
+      "sar_db": 19.388938039749043,
+      "sdr_bss_db": 18.70157138212247,
+      "vocal_leak_db": -27.187711320207647,
+      "vocal_gain": 0.12876858919847067,
+      "inst_gain": 0.9895409239720566,
+      "vocal_leak_baseline_db": -9.385147126693877,
+      "vocal_leak_reduction_db": 17.80256419351377,
+      "sir_improvement_db": 17.71188829129425,
+      "band_vocal_residual_db": {
+        "0-200Hz": -17.803801249065444,
+        "200-800Hz": -17.803801249065444,
+        "800-3000Hz": -17.803801249065444,
+        "3000-8000Hz": -17.803801249065444,
+        "8000-30000Hz": -17.803801249065444
+      },
+      "q_peak": 0.5825382471084595,
+      "q_rms_dbfs": -26.651258035204904,
+      "q_clipped_fraction": 0.0,
+      "q_has_nan": false,
+      "q_stereo_corr": 0.8813648314911712,
+      "side_mid_ratio_est": 0.06337019056081772,
+      "side_mid_ratio_ref": 0.0649605244398117,
+      "side_mid_delta_db": -0.1076450928376993,
+      "log_spectral_distance_db": 3.0553877353668213,
+      "transient_corr": 0.9885325811310419,
+      "score": {
+        "P_instrument": 0.8894180437199095,
+        "P_vocal": 0.7483158451698864,
+        "P_artifact": 0.8231489673291508,
+        "Q": 0.8300919127687876
+      },
+      "length_match": true
+    },
+    "perf": {
+      "inference_s": 105.22138930000074,
+      "audio_s": 30.0,
+      "rtf": 3.507379643333358,
+      "peak_vram_mb": 0.0,
+      "device": "cpu",
+      "cpu_percent_after_inference": 41.2
+    }
+  },
+  {
+    "track": "Ben Carrigan - We'll Talk About It All Tonight",
+    "config": {
+      "model": "htdemucs_ft",
+      "method": "residual",
+      "shifts": 0,
+      "overlap": 0.25,
+      "device": "auto"
+    },
+    "metrics": {
+      "inst_si_sdr": 19.83154794080422,
+      "inst_si_sdr_baseline_mixture": 9.418853852322888,
+      "inst_sdr": 19.874511417487216,
+      "reconstruction_error_db": -19.87451171875,
+      "inst_si_sdr_improvement": 10.412694088481333,
+      "sir_db": 28.444408751374986,
+      "sar_db": 20.476356044265263,
+      "sdr_bss_db": 19.82769636842493,
+      "vocal_leak_db": -28.519259540219622,
+      "vocal_gain": 0.11046699152969322,
+      "inst_gain": 0.9914195088283352,
+      "vocal_leak_baseline_db": -9.385147126693877,
+      "vocal_leak_reduction_db": 19.134112413525745,
+      "sir_improvement_db": 19.059910525989828,
+      "band_vocal_residual_db": {
+        "0-200Hz": -19.13534946909158,
+        "200-800Hz": -19.135349469091583,
+        "800-3000Hz": -19.135349469091583,
+        "3000-8000Hz": -19.135349469091583,
+        "8000-30000Hz": -19.13534946909158
+      },
+      "q_peak": 0.5926361680030823,
+      "q_rms_dbfs": -26.648615466882255,
+      "q_clipped_fraction": 0.0,
+      "q_has_nan": false,
+      "q_stereo_corr": 0.8817778413565776,
+      "side_mid_ratio_est": 0.06313745677471161,
+      "side_mid_ratio_ref": 0.0649605244398117,
+      "side_mid_delta_db": -0.12362438184585302,
+      "log_spectral_distance_db": 1.661692500114441,
+      "transient_corr": 0.9902310630867324,
+      "score": {
+        "P_instrument": 0.9442994107931084,
+        "P_vocal": 0.7929753527483455,
+        "P_artifact": 0.8412726007377545,
+        "Q": 0.8758819689691384
+      },
+      "length_match": true
+    },
+    "perf": {
+      "inference_s": 105.22138930000074,
+      "audio_s": 30.0,
+      "rtf": 3.507379643333358,
+      "peak_vram_mb": 0.0,
+      "device": "cpu",
+      "cpu_percent_after_inference": 0.0
+    }
+  }
+]

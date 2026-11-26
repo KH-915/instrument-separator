@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0",
+  "name": "musdb-2tracks-20s",
+  "inputs": [
+    {"path": "data/musdb18hq/test/AM Contra - Heart Peripheral/mixture.wav", "reference_dir": "data/musdb18hq/test/AM Contra - Heart Peripheral", "offset_s": 30, "duration_s": 20},
+    {"path": "data/musdb18hq/test/Al James - Schoolboy Facination/mixture.wav", "reference_dir": "data/musdb18hq/test/Al James - Schoolboy Facination", "offset_s": 30, "duration_s": 20}
+  ],
+  "models": [
+    {"adapter": "demucs", "params": {"model": "htdemucs", "method": "direct"}},
+    {"adapter": "demucs", "params": {"model": "htdemucs", "method": "residual"}},
+    {"adapter": "demucs", "params": {"model": "htdemucs_ft", "method": "residual"}},
+    {"adapter": "center_cancel"}
+  ],
+  "repetitions": 3,
+  "warmup_runs": 1,
+  "sampling_interval_s": 0.25,
+  "seed": 0,
+  "output_root": "benchmark/sessions"
+}

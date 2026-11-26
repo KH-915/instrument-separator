@@ -1,0 +1,62 @@
+{
+  "inputs": [
+    {
+      "path": "data\\musdb18hq\\test\\AM Contra - Heart Peripheral\\mixture.wav",
+      "id": null,
+      "reference_dir": "data/musdb18hq/test/AM Contra - Heart Peripheral",
+      "offset_s": 30.0,
+      "duration_s": 20.0
+    },
+    {
+      "path": "data\\musdb18hq\\test\\Al James - Schoolboy Facination\\mixture.wav",
+      "id": null,
+      "reference_dir": "data/musdb18hq/test/Al James - Schoolboy Facination",
+      "offset_s": 30.0,
+      "duration_s": 20.0
+    }
+  ],
+  "models": [
+    {
+      "adapter": "demucs",
+      "name": null,
+      "params": {
+        "model": "htdemucs",
+        "method": "direct"
+      }
+    },
+    {
+      "adapter": "demucs",
+      "name": null,
+      "params": {
+        "model": "htdemucs",
+        "method": "residual"
+      }
+    },
+    {
+      "adapter": "demucs",
+      "name": null,
+      "params": {
+        "model": "htdemucs_ft",
+        "method": "residual"
+      }
+    },
+    {
+      "adapter": "center_cancel",
+      "name": null,
+      "params": {}
+    }
+  ],
+  "name": "benchmark",
+  "schema_version": "1.0",
+  "repetitions": 3,
+  "warmup_runs": 1,
+  "sampling_interval_s": 0.25,
+  "seed": 0,
+  "output_root": "benchmark/sessions",
+  "save_outputs": true,
+  "keep_all_rep_outputs": false,
+  "checksum_checkpoints": true,
+  "torch_threads": null,
+  "duration_tolerance_frames": 0,
+  "human_eval_path": null
+}

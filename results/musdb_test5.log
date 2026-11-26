@@ -1,0 +1,41 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+E:\Khoi\Python\Lib\site-packages\huggingface_hub\file_download.py:150: UserWarning: `huggingface_hub` cache-system uses symlinks by default to efficiently store duplicated files but your machine does not support them in C:\Users\Welcome\.cache\huggingface\hub\models--adefossez--HTDemucs-ft. Caching files will still work but in a degraded version that might require more space on your disk. This warning can be disabled by setting the `HF_HUB_DISABLE_SYMLINKS_WARNING` environment variable. For more details, see https://huggingface.co/docs/huggingface_hub/how-to-cache#limitations.
+To support symlinks on Windows, you either need to activate Developer Mode or to run Python as an administrator. In order to activate developer mode, see this article: https://docs.microsoft.com/en-us/windows/apps/get-started/enable-your-device-for-development
+  warnings.warn(message)
+E:\Khoi\Python\Lib\site-packages\huggingface_hub\file_download.py:150: UserWarning: `huggingface_hub` cache-system uses symlinks by default to efficiently store duplicated files but your machine does not support them in C:\Users\Welcome\.cache\huggingface\hub. Caching files will still work but in a degraded version that might require more space on your disk. This warning can be disabled by setting the `HF_HUB_DISABLE_SYMLINKS_WARNING` environment variable. For more details, see https://huggingface.co/docs/huggingface_hub/how-to-cache#limitations.
+To support symlinks on Windows, you either need to activate Developer Mode or to run Python as an administrator. In order to activate developer mode, see this article: https://docs.microsoft.com/en-us/windows/apps/get-started/enable-your-device-for-development
+  warnings.warn(message)
+Al James - Schoolboy Facination htdemucs     direct    Q=0.799 dSI-SDR=+10.72 leak_red=+22.1dB rtf=1.04
+Al James - Schoolboy Facination htdemucs     residual  Q=0.808 dSI-SDR=+10.74 leak_red=+22.0dB rtf=1.04
+Al James - Schoolboy Facination htdemucs_ft  direct    Q=0.803 dSI-SDR=+10.53 leak_red=+22.4dB rtf=3.62
+Al James - Schoolboy Facination htdemucs_ft  residual  Q=0.810 dSI-SDR=+10.92 leak_red=+21.7dB rtf=3.62
+AM Contra - Heart Peripheral htdemucs     direct    Q=0.941 dSI-SDR=+14.65 leak_red=+34.1dB rtf=0.86
+AM Contra - Heart Peripheral htdemucs     residual  Q=0.966 dSI-SDR=+16.05 leak_red=+34.9dB rtf=0.86
+AM Contra - Heart Peripheral htdemucs_ft  direct    Q=0.932 dSI-SDR=+12.63 leak_red=+35.7dB rtf=3.68
+AM Contra - Heart Peripheral htdemucs_ft  residual  Q=0.969 dSI-SDR=+16.23 leak_red=+35.1dB rtf=3.68
+Angels In Amplifiers - I'm Alright htdemucs     direct    Q=0.907 dSI-SDR=+12.26 leak_red=+26.2dB rtf=0.87
+Angels In Amplifiers - I'm Alright htdemucs     residual  Q=0.922 dSI-SDR=+12.47 leak_red=+26.4dB rtf=0.87
+Angels In Amplifiers - I'm Alright htdemucs_ft  direct    Q=0.910 dSI-SDR=+11.91 leak_red=+26.6dB rtf=3.60
+Angels In Amplifiers - I'm Alright htdemucs_ft  residual  Q=0.932 dSI-SDR=+12.85 leak_red=+27.8dB rtf=3.60
+Arise - Run Run Run      htdemucs     direct    Q=0.909 dSI-SDR=+12.69 leak_red=+26.3dB rtf=0.87
+Arise - Run Run Run      htdemucs     residual  Q=0.915 dSI-SDR=+13.19 leak_red=+24.1dB rtf=0.87
+Arise - Run Run Run      htdemucs_ft  direct    Q=0.863 dSI-SDR=+8.88 leak_red=+27.8dB rtf=3.57
+Arise - Run Run Run      htdemucs_ft  residual  Q=0.943 dSI-SDR=+14.02 leak_red=+28.7dB rtf=3.57
+Ben Carrigan - We'll Talk About It All Tonight htdemucs     direct    Q=0.808 dSI-SDR=+9.11 leak_red=+15.7dB rtf=0.82
+Ben Carrigan - We'll Talk About It All Tonight htdemucs     residual  Q=0.821 dSI-SDR=+9.21 leak_red=+15.8dB rtf=0.82
+Ben Carrigan - We'll Talk About It All Tonight htdemucs_ft  direct    Q=0.830 dSI-SDR=+9.29 leak_red=+17.8dB rtf=3.51
+Ben Carrigan - We'll Talk About It All Tonight htdemucs_ft  residual  Q=0.876 dSI-SDR=+10.41 leak_red=+19.1dB rtf=3.51
+# Benchmark results
+
+Dataset: MUSDB18-HQ (test split), first 5 tracks, 30.0s excerpts
+
+Hardware: `{"platform": "Windows-11-10.0.22621-SP0", "cpu_count": 8, "ram_gb": 15.7, "cuda": false, "gpu": null, "torch": "2.14.1+cpu"}`
+
+| model | method | n | inst SI-SDR | dSI-SDR | SIR | SAR | leak red. (dB) | vocal gain left | LSD | Q | RTF | verdict |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| htdemucs | direct | 5 | 18.57 | +11.89 | 31.4 | 19.0 | 24.9 | 0.072 | 4.48 | 0.873 | 0.89 | accepted |
+| htdemucs | residual | 5 | 19.01 | +12.33 | 31.2 | 19.4 | 24.7 | 0.074 | 3.24 | 0.886 | 0.89 | accepted |
+| htdemucs_ft | direct | 5 | 17.32 | +10.65 | 32.5 | 17.6 | 26.1 | 0.062 | 4.60 | 0.868 | 3.60 | REJECTED: instrumental SI-SDR dropped > 1.0 dB vs baseline |
+| htdemucs_ft | residual | 5 | 19.57 | +12.89 | 33.0 | 19.9 | 26.5 | 0.058 | 3.13 | 0.906 | 3.60 | **WINNER** |
+
+Note: these numbers do not demonstrate *complete* vocal removal; residual vocal gain > 0 means audible leakage may remain. Subjective listening of shortlisted configs is still required.

@@ -1,0 +1,16 @@
+{
+  "produced": [
+    "01_inference_time",
+    "02_end_to_end_time",
+    "03_rtf",
+    "04_cpu_over_time",
+    "05_ram_over_time",
+    "07_peak_memory",
+    "08_sdr_si_sdr",
+    "09_quality_vs_time",
+    "10_quality_vs_memory"
+  ],
+  "skipped": {
+    "06_gpu_over_time": "no 'gpu_util_pct' samples (unsupported sensor, or runs shorter than the sampling interval)"
+  }
+}

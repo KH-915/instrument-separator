@@ -1,0 +1,162 @@
+{
+  "hardware_detected": {
+    "cpu": {
+      "model": "11th Gen Intel(R) Core(TM) i5-11320H @ 3.20GHz",
+      "_kinds": {
+        "model": "measured",
+        "manufacturer": "measured",
+        "architecture": "measured",
+        "physical_cores": "measured",
+        "logical_processors": "measured",
+        "max_frequency_mhz": "measured",
+        "base_frequency_mhz_at_detection": "measured"
+      },
+      "manufacturer": "GenuineIntel",
+      "architecture": "AMD64",
+      "physical_cores": 4,
+      "logical_processors": 8,
+      "max_frequency_mhz": 2496.0,
+      "_units": {
+        "max_frequency_mhz": "MHz",
+        "base_frequency_mhz_at_detection": "MHz"
+      },
+      "base_frequency_mhz_at_detection": 2496.0
+    },
+    "gpu": {
+      "devices": [
+        {
+          "manufacturer": "Intel",
+          "model": "Intel(R) Iris(R) Xe Graphics",
+          "memory_mb": 1024,
+          "driver": "31.0.101.4502",
+          "architecture": null,
+          "source": "Win32_VideoController",
+          "note": "AdapterRAM is a 32-bit WMI field and under-reports GPUs with >4 GiB; may be shared system memory"
+        }
+      ],
+      "architecture_note": "GPU architecture is only reported where the driver exposes it (NVIDIA compute capability)"
+    },
+    "ram": {
+      "total_mb": 16123,
+      "_kinds": {
+        "total_mb": "measured",
+        "available_at_detection_mb": "measured"
+      },
+      "_units": {
+        "total_mb": "MB",
+        "available_at_detection_mb": "MB"
+      },
+      "available_at_detection_mb": 2989
+    },
+    "storage": {
+      "benchmark_drive": "D:",
+      "_kinds": {
+        "benchmark_drive": "measured",
+        "media_type": "measured"
+      },
+      "media_type": "SSD",
+      "bus_type": "RAID",
+      "device": "NVMe KBG40ZNS512G NVMe KIOXIA 512GB"
+    }
+  },
+  "operating_system": {
+    "name": "Windows",
+    "_kinds": {
+      "name": "measured",
+      "release": "measured",
+      "version": "measured",
+      "platform": "measured"
+    },
+    "release": "11",
+    "version": "10.0.22621",
+    "platform": "Windows-11-10.0.22621-SP0"
+  },
+  "software": {
+    "python": "3.12.8",
+    "_kinds": {
+      "python": "measured",
+      "python_implementation": "measured",
+      "pytorch": "measured",
+      "onnxruntime": "measured",
+      "numpy": "measured",
+      "inference_backend": "measured",
+      "torch_num_threads_default": "measured",
+      "cuda_available_to_torch": "measured"
+    },
+    "python_implementation": "CPython",
+    "pytorch": "2.14.1+cpu",
+    "cuda": null,
+    "_unavailable": {
+      "cuda": "PyTorch build has no CUDA support (CPU-only wheel)"
+    },
+    "onnxruntime": "1.30.0",
+    "numpy": "2.3.5",
+    "audio_and_support_libraries": {
+      "scipy": "1.18.1",
+      "soundfile": "0.14.0",
+      "demucs": "4.1.0",
+      "psutil": "7.2.2",
+      "matplotlib": "3.10.8",
+      "torchaudio": null,
+      "librosa": null,
+      "libsndfile": "1.2.2"
+    },
+    "model_frameworks": {
+      "demucs": "4.1.0"
+    },
+    "inference_backend": "PyTorch eager (no torch.compile / ONNX / TensorRT)",
+    "torch_num_threads_default": 4,
+    "cuda_available_to_torch": false
+  },
+  "application": {
+    "version": "0.2.0",
+    "_kinds": {
+      "version": "measured"
+    },
+    "git": {
+      "commit": null,
+      "_unavailable": {
+        "commit": "project directory is not a git repository"
+      }
+    }
+  },
+  "collected_utc": "2026-11-05T08:30:37.609230+00:00",
+  "note": "'hardware_detected' lists what exists. The device and thread count each run actually used are stored per execution (execution.runtime).",
+  "monitoring_capabilities": {
+    "cpu_utilization": {
+      "supported": true
+    },
+    "per_core_utilization": {
+      "supported": true
+    },
+    "cpu_time": {
+      "supported": true
+    },
+    "cpu_frequency": {
+      "supported": true
+    },
+    "ram": {
+      "supported": true
+    },
+    "gpu": {
+      "supported": false,
+      "reason": "nvidia-smi not found (no NVIDIA GPU/driver)"
+    },
+    "cpu_temperature": {
+      "supported": false,
+      "reason": "no OS-exposed CPU temperature sensor (psutil.sensors_temperatures unsupported on this OS/hardware)"
+    },
+    "system_temperature": {
+      "supported": false,
+      "reason": "no OS-exposed CPU temperature sensor (psutil.sensors_temperatures unsupported on this OS/hardware)"
+    },
+    "power_consumption": {
+      "supported": false,
+      "reason": "no portable power counter (RAPL / vendor SDK not accessed)"
+    },
+    "thermal_throttling": {
+      "supported": false,
+      "reason": "no throttle flag exposed; only CPU frequency samples (cpu_freq_mhz) are recorded as an indirect indicator"
+    }
+  }
+}

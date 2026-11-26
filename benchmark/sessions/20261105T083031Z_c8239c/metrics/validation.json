@@ -1,0 +1,4251 @@
+[
+  {
+    "execution_id": "b962ceb0a3fb4b95b9824e1fe872fb31",
+    "model": "htdemucs/direct",
+    "input_id": "AM Contra - Heart Peripheral",
+    "kind": "warmup",
+    "status": "success",
+    "validation": {
+      "files": {
+        "drums": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.5407897233963013,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -22.25900559434834,
+          "sha256": "a117dce5754f6772d87e15fe7b66aab33c63967d54d13442167045126e728942",
+          "errors": [],
+          "warnings": []
+        },
+        "bass": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.23320090770721436,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -26.64101980973976,
+          "sha256": "3883e960ab9262e44a302fd6a9da608eb5c9f88cbc647a466d36cfbc1f513999",
+          "errors": [],
+          "warnings": []
+        },
+        "other": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.2553170919418335,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -37.64526116422559,
+          "sha256": "1f61484889d634fcaee38d1643f82ae90312a1e921dca4aa7d6958e9d7131499",
+          "errors": [],
+          "warnings": []
+        },
+        "vocals": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.40079188346862793,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -24.905537309996273,
+          "sha256": "ae44a68be3b623249b914ce44e5ae81fb66bded2d1c8c71d8243d3adb719ec61",
+          "errors": [],
+          "warnings": []
+        },
+        "instrumental": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.5775418281555176,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -20.541703217215627,
+          "sha256": "fa38b76cfe6749dcc5217035615cd7f8a7f641d995c58e83be281e3f9b932773",
+          "errors": [],
+          "warnings": []
+        }
+      },
+      "stem_count": 5,
+      "_kinds": {
+        "stem_count": "measured",
+        "valid": "calculated"
+      },
+      "errors": [],
+      "warnings": [],
+      "valid": true
+    },
+    "error": null
+  },
+  {
+    "execution_id": "9246a5e1cd754ec2aa8491d11c59c035",
+    "model": "htdemucs/direct",
+    "input_id": "AM Contra - Heart Peripheral",
+    "kind": "measured",
+    "status": "success",
+    "validation": {
+      "files": {
+        "drums": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.5407897233963013,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -22.25900559434834,
+          "sha256": "a117dce5754f6772d87e15fe7b66aab33c63967d54d13442167045126e728942",
+          "errors": [],
+          "warnings": []
+        },
+        "bass": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.23320090770721436,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -26.64101980973976,
+          "sha256": "3883e960ab9262e44a302fd6a9da608eb5c9f88cbc647a466d36cfbc1f513999",
+          "errors": [],
+          "warnings": []
+        },
+        "other": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.2553170919418335,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -37.64526116422559,
+          "sha256": "1f61484889d634fcaee38d1643f82ae90312a1e921dca4aa7d6958e9d7131499",
+          "errors": [],
+          "warnings": []
+        },
+        "vocals": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.40079188346862793,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -24.905537309996273,
+          "sha256": "ae44a68be3b623249b914ce44e5ae81fb66bded2d1c8c71d8243d3adb719ec61",
+          "errors": [],
+          "warnings": []
+        },
+        "instrumental": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.5775418281555176,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -20.541703217215627,
+          "sha256": "fa38b76cfe6749dcc5217035615cd7f8a7f641d995c58e83be281e3f9b932773",
+          "errors": [],
+          "warnings": []
+        }
+      },
+      "stem_count": 5,
+      "_kinds": {
+        "stem_count": "measured",
+        "valid": "calculated"
+      },
+      "errors": [],
+      "warnings": [],
+      "valid": true
+    },
+    "error": null
+  },
+  {
+    "execution_id": "5a4ee410042c4f62a6f903e92fedf972",
+    "model": "htdemucs/direct",
+    "input_id": "AM Contra - Heart Peripheral",
+    "kind": "measured",
+    "status": "success",
+    "validation": {
+      "files": {
+        "drums": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.5407897233963013,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -22.25900559434834,
+          "sha256": "a117dce5754f6772d87e15fe7b66aab33c63967d54d13442167045126e728942",
+          "errors": [],
+          "warnings": []
+        },
+        "bass": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.23320090770721436,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -26.64101980973976,
+          "sha256": "3883e960ab9262e44a302fd6a9da608eb5c9f88cbc647a466d36cfbc1f513999",
+          "errors": [],
+          "warnings": []
+        },
+        "other": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.2553170919418335,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -37.64526116422559,
+          "sha256": "1f61484889d634fcaee38d1643f82ae90312a1e921dca4aa7d6958e9d7131499",
+          "errors": [],
+          "warnings": []
+        },
+        "vocals": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.40079188346862793,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -24.905537309996273,
+          "sha256": "ae44a68be3b623249b914ce44e5ae81fb66bded2d1c8c71d8243d3adb719ec61",
+          "errors": [],
+          "warnings": []
+        },
+        "instrumental": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.5775418281555176,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -20.541703217215627,
+          "sha256": "fa38b76cfe6749dcc5217035615cd7f8a7f641d995c58e83be281e3f9b932773",
+          "errors": [],
+          "warnings": []
+        }
+      },
+      "stem_count": 5,
+      "_kinds": {
+        "stem_count": "measured",
+        "valid": "calculated"
+      },
+      "errors": [],
+      "warnings": [],
+      "valid": true
+    },
+    "error": null
+  },
+  {
+    "execution_id": "830eb0b1dacf48fda8efdb17c44338ba",
+    "model": "htdemucs/direct",
+    "input_id": "AM Contra - Heart Peripheral",
+    "kind": "measured",
+    "status": "success",
+    "validation": {
+      "files": {
+        "drums": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.5407897233963013,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -22.25900559434834,
+          "sha256": "a117dce5754f6772d87e15fe7b66aab33c63967d54d13442167045126e728942",
+          "errors": [],
+          "warnings": []
+        },
+        "bass": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.23320090770721436,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -26.64101980973976,
+          "sha256": "3883e960ab9262e44a302fd6a9da608eb5c9f88cbc647a466d36cfbc1f513999",
+          "errors": [],
+          "warnings": []
+        },
+        "other": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.2553170919418335,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -37.64526116422559,
+          "sha256": "1f61484889d634fcaee38d1643f82ae90312a1e921dca4aa7d6958e9d7131499",
+          "errors": [],
+          "warnings": []
+        },
+        "vocals": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.40079188346862793,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -24.905537309996273,
+          "sha256": "ae44a68be3b623249b914ce44e5ae81fb66bded2d1c8c71d8243d3adb719ec61",
+          "errors": [],
+          "warnings": []
+        },
+        "instrumental": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.5775418281555176,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -20.541703217215627,
+          "sha256": "fa38b76cfe6749dcc5217035615cd7f8a7f641d995c58e83be281e3f9b932773",
+          "errors": [],
+          "warnings": []
+        }
+      },
+      "stem_count": 5,
+      "_kinds": {
+        "stem_count": "measured",
+        "valid": "calculated"
+      },
+      "errors": [],
+      "warnings": [],
+      "valid": true
+    },
+    "error": null
+  },
+  {
+    "execution_id": "0bd1480753ee40c6b07b7795a696380c",
+    "model": "htdemucs/direct",
+    "input_id": "Al James - Schoolboy Facination",
+    "kind": "measured",
+    "status": "success",
+    "validation": {
+      "files": {
+        "drums": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.4740307331085205,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -27.233109350724884,
+          "sha256": "abf80c7abcc7b92d7525691c131b6354e14088674e403d061e4afcf35e3b7bcd",
+          "errors": [],
+          "warnings": []
+        },
+        "bass": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.2932112216949463,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -25.242586423220786,
+          "sha256": "de0aaad39b51fa1607eda3961944caeb2271df01a6c542ac58d7dd9153b010c8",
+          "errors": [],
+          "warnings": []
+        },
+        "other": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.2684788703918457,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -27.51416192292705,
+          "sha256": "cef52102364dad0a1116aca5615aaea88147ab43c8669634c6fd25ffd9f7f0cc",
+          "errors": [],
+          "warnings": []
+        },
+        "vocals": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.48213279247283936,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -24.184099924299744,
+          "sha256": "10e2469984d7f245daf4cce8cbd8357a46523e2eae32961cb7500e200f6f56e7",
+          "errors": [],
+          "warnings": []
+        },
+        "instrumental": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.5903850793838501,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -21.267550330735663,
+          "sha256": "d8005376324ca4e800e38a4ae638b211142aa53772f283ea4d0c414c996a4d54",
+          "errors": [],
+          "warnings": []
+        }
+      },
+      "stem_count": 5,
+      "_kinds": {
+        "stem_count": "measured",
+        "valid": "calculated"
+      },
+      "errors": [],
+      "warnings": [],
+      "valid": true
+    },
+    "error": null
+  },
+  {
+    "execution_id": "4d292314c7894f89a50babbb595d130a",
+    "model": "htdemucs/direct",
+    "input_id": "Al James - Schoolboy Facination",
+    "kind": "measured",
+    "status": "success",
+    "validation": {
+      "files": {
+        "drums": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.4740307331085205,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -27.233109350724884,
+          "sha256": "abf80c7abcc7b92d7525691c131b6354e14088674e403d061e4afcf35e3b7bcd",
+          "errors": [],
+          "warnings": []
+        },
+        "bass": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.2932112216949463,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -25.242586423220786,
+          "sha256": "de0aaad39b51fa1607eda3961944caeb2271df01a6c542ac58d7dd9153b010c8",
+          "errors": [],
+          "warnings": []
+        },
+        "other": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.2684788703918457,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -27.51416192292705,
+          "sha256": "cef52102364dad0a1116aca5615aaea88147ab43c8669634c6fd25ffd9f7f0cc",
+          "errors": [],
+          "warnings": []
+        },
+        "vocals": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.48213279247283936,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -24.184099924299744,
+          "sha256": "10e2469984d7f245daf4cce8cbd8357a46523e2eae32961cb7500e200f6f56e7",
+          "errors": [],
+          "warnings": []
+        },
+        "instrumental": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.5903850793838501,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -21.267550330735663,
+          "sha256": "d8005376324ca4e800e38a4ae638b211142aa53772f283ea4d0c414c996a4d54",
+          "errors": [],
+          "warnings": []
+        }
+      },
+      "stem_count": 5,
+      "_kinds": {
+        "stem_count": "measured",
+        "valid": "calculated"
+      },
+      "errors": [],
+      "warnings": [],
+      "valid": true
+    },
+    "error": null
+  },
+  {
+    "execution_id": "7d2ab96c624444e0b5e6b01b5a94c3fd",
+    "model": "htdemucs/direct",
+    "input_id": "Al James - Schoolboy Facination",
+    "kind": "measured",
+    "status": "success",
+    "validation": {
+      "files": {
+        "drums": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.4740307331085205,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -27.233109350724884,
+          "sha256": "abf80c7abcc7b92d7525691c131b6354e14088674e403d061e4afcf35e3b7bcd",
+          "errors": [],
+          "warnings": []
+        },
+        "bass": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.2932112216949463,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -25.242586423220786,
+          "sha256": "de0aaad39b51fa1607eda3961944caeb2271df01a6c542ac58d7dd9153b010c8",
+          "errors": [],
+          "warnings": []
+        },
+        "other": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.2684788703918457,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -27.51416192292705,
+          "sha256": "cef52102364dad0a1116aca5615aaea88147ab43c8669634c6fd25ffd9f7f0cc",
+          "errors": [],
+          "warnings": []
+        },
+        "vocals": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.48213279247283936,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -24.184099924299744,
+          "sha256": "10e2469984d7f245daf4cce8cbd8357a46523e2eae32961cb7500e200f6f56e7",
+          "errors": [],
+          "warnings": []
+        },
+        "instrumental": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.5903850793838501,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -21.267550330735663,
+          "sha256": "d8005376324ca4e800e38a4ae638b211142aa53772f283ea4d0c414c996a4d54",
+          "errors": [],
+          "warnings": []
+        }
+      },
+      "stem_count": 5,
+      "_kinds": {
+        "stem_count": "measured",
+        "valid": "calculated"
+      },
+      "errors": [],
+      "warnings": [],
+      "valid": true
+    },
+    "error": null
+  },
+  {
+    "execution_id": "4598554052ce48d8905ca7e456ea0d99",
+    "model": "htdemucs/residual",
+    "input_id": "AM Contra - Heart Peripheral",
+    "kind": "warmup",
+    "status": "success",
+    "validation": {
+      "files": {
+        "drums": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.5407897233963013,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -22.25900559434834,
+          "sha256": "a117dce5754f6772d87e15fe7b66aab33c63967d54d13442167045126e728942",
+          "errors": [],
+          "warnings": []
+        },
+        "bass": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.23320090770721436,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -26.64101980973976,
+          "sha256": "3883e960ab9262e44a302fd6a9da608eb5c9f88cbc647a466d36cfbc1f513999",
+          "errors": [],
+          "warnings": []
+        },
+        "other": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.2553170919418335,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -37.64526116422559,
+          "sha256": "1f61484889d634fcaee38d1643f82ae90312a1e921dca4aa7d6958e9d7131499",
+          "errors": [],
+          "warnings": []
+        },
+        "vocals": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.40079188346862793,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -24.905537309996273,
+          "sha256": "ae44a68be3b623249b914ce44e5ae81fb66bded2d1c8c71d8243d3adb719ec61",
+          "errors": [],
+          "warnings": []
+        },
+        "instrumental": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.5889600515365601,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -20.492666275601273,
+          "sha256": "99de67b0cae6f2507ac06defdb4e7b310ff0dd8e3f312eec02caabd4f6524146",
+          "errors": [],
+          "warnings": []
+        }
+      },
+      "stem_count": 5,
+      "_kinds": {
+        "stem_count": "measured",
+        "valid": "calculated"
+      },
+      "errors": [],
+      "warnings": [],
+      "valid": true
+    },
+    "error": null
+  },
+  {
+    "execution_id": "663f80b9d18e4767926b90400820b333",
+    "model": "htdemucs/residual",
+    "input_id": "AM Contra - Heart Peripheral",
+    "kind": "measured",
+    "status": "success",
+    "validation": {
+      "files": {
+        "drums": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.5407897233963013,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -22.25900559434834,
+          "sha256": "a117dce5754f6772d87e15fe7b66aab33c63967d54d13442167045126e728942",
+          "errors": [],
+          "warnings": []
+        },
+        "bass": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.23320090770721436,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -26.64101980973976,
+          "sha256": "3883e960ab9262e44a302fd6a9da608eb5c9f88cbc647a466d36cfbc1f513999",
+          "errors": [],
+          "warnings": []
+        },
+        "other": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.2553170919418335,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -37.64526116422559,
+          "sha256": "1f61484889d634fcaee38d1643f82ae90312a1e921dca4aa7d6958e9d7131499",
+          "errors": [],
+          "warnings": []
+        },
+        "vocals": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.40079188346862793,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -24.905537309996273,
+          "sha256": "ae44a68be3b623249b914ce44e5ae81fb66bded2d1c8c71d8243d3adb719ec61",
+          "errors": [],
+          "warnings": []
+        },
+        "instrumental": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.5889600515365601,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -20.492666275601273,
+          "sha256": "99de67b0cae6f2507ac06defdb4e7b310ff0dd8e3f312eec02caabd4f6524146",
+          "errors": [],
+          "warnings": []
+        }
+      },
+      "stem_count": 5,
+      "_kinds": {
+        "stem_count": "measured",
+        "valid": "calculated"
+      },
+      "errors": [],
+      "warnings": [],
+      "valid": true
+    },
+    "error": null
+  },
+  {
+    "execution_id": "db7b323cc7f74c7bbce5dee8635d5bfd",
+    "model": "htdemucs/residual",
+    "input_id": "AM Contra - Heart Peripheral",
+    "kind": "measured",
+    "status": "success",
+    "validation": {
+      "files": {
+        "drums": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.5407897233963013,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -22.25900559434834,
+          "sha256": "a117dce5754f6772d87e15fe7b66aab33c63967d54d13442167045126e728942",
+          "errors": [],
+          "warnings": []
+        },
+        "bass": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.23320090770721436,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -26.64101980973976,
+          "sha256": "3883e960ab9262e44a302fd6a9da608eb5c9f88cbc647a466d36cfbc1f513999",
+          "errors": [],
+          "warnings": []
+        },
+        "other": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.2553170919418335,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -37.64526116422559,
+          "sha256": "1f61484889d634fcaee38d1643f82ae90312a1e921dca4aa7d6958e9d7131499",
+          "errors": [],
+          "warnings": []
+        },
+        "vocals": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.40079188346862793,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -24.905537309996273,
+          "sha256": "ae44a68be3b623249b914ce44e5ae81fb66bded2d1c8c71d8243d3adb719ec61",
+          "errors": [],
+          "warnings": []
+        },
+        "instrumental": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.5889600515365601,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -20.492666275601273,
+          "sha256": "99de67b0cae6f2507ac06defdb4e7b310ff0dd8e3f312eec02caabd4f6524146",
+          "errors": [],
+          "warnings": []
+        }
+      },
+      "stem_count": 5,
+      "_kinds": {
+        "stem_count": "measured",
+        "valid": "calculated"
+      },
+      "errors": [],
+      "warnings": [],
+      "valid": true
+    },
+    "error": null
+  },
+  {
+    "execution_id": "fe219c0d61b84e36b03a13a0335f4a13",
+    "model": "htdemucs/residual",
+    "input_id": "AM Contra - Heart Peripheral",
+    "kind": "measured",
+    "status": "success",
+    "validation": {
+      "files": {
+        "drums": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.5407897233963013,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -22.25900559434834,
+          "sha256": "a117dce5754f6772d87e15fe7b66aab33c63967d54d13442167045126e728942",
+          "errors": [],
+          "warnings": []
+        },
+        "bass": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.23320090770721436,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -26.64101980973976,
+          "sha256": "3883e960ab9262e44a302fd6a9da608eb5c9f88cbc647a466d36cfbc1f513999",
+          "errors": [],
+          "warnings": []
+        },
+        "other": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.2553170919418335,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -37.64526116422559,
+          "sha256": "1f61484889d634fcaee38d1643f82ae90312a1e921dca4aa7d6958e9d7131499",
+          "errors": [],
+          "warnings": []
+        },
+        "vocals": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.40079188346862793,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -24.905537309996273,
+          "sha256": "ae44a68be3b623249b914ce44e5ae81fb66bded2d1c8c71d8243d3adb719ec61",
+          "errors": [],
+          "warnings": []
+        },
+        "instrumental": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.5889600515365601,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -20.492666275601273,
+          "sha256": "99de67b0cae6f2507ac06defdb4e7b310ff0dd8e3f312eec02caabd4f6524146",
+          "errors": [],
+          "warnings": []
+        }
+      },
+      "stem_count": 5,
+      "_kinds": {
+        "stem_count": "measured",
+        "valid": "calculated"
+      },
+      "errors": [],
+      "warnings": [],
+      "valid": true
+    },
+    "error": null
+  },
+  {
+    "execution_id": "d07d5beb6ca948cb8014ed6083e421eb",
+    "model": "htdemucs/residual",
+    "input_id": "Al James - Schoolboy Facination",
+    "kind": "measured",
+    "status": "success",
+    "validation": {
+      "files": {
+        "drums": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.4740307331085205,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -27.233109350724884,
+          "sha256": "abf80c7abcc7b92d7525691c131b6354e14088674e403d061e4afcf35e3b7bcd",
+          "errors": [],
+          "warnings": []
+        },
+        "bass": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.2932112216949463,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -25.242586423220786,
+          "sha256": "de0aaad39b51fa1607eda3961944caeb2271df01a6c542ac58d7dd9153b010c8",
+          "errors": [],
+          "warnings": []
+        },
+        "other": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.2684788703918457,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -27.51416192292705,
+          "sha256": "cef52102364dad0a1116aca5615aaea88147ab43c8669634c6fd25ffd9f7f0cc",
+          "errors": [],
+          "warnings": []
+        },
+        "vocals": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.48213279247283936,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -24.184099924299744,
+          "sha256": "10e2469984d7f245daf4cce8cbd8357a46523e2eae32961cb7500e200f6f56e7",
+          "errors": [],
+          "warnings": []
+        },
+        "instrumental": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.6100343465805054,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -21.2233580184399,
+          "sha256": "685b175c3f6bc868ff26515d6f3e4390666d0c4c58df17323492fff6d8ff1e7f",
+          "errors": [],
+          "warnings": []
+        }
+      },
+      "stem_count": 5,
+      "_kinds": {
+        "stem_count": "measured",
+        "valid": "calculated"
+      },
+      "errors": [],
+      "warnings": [],
+      "valid": true
+    },
+    "error": null
+  },
+  {
+    "execution_id": "f6fd644dc05b44b7a88fd9c3f7ca93db",
+    "model": "htdemucs/residual",
+    "input_id": "Al James - Schoolboy Facination",
+    "kind": "measured",
+    "status": "success",
+    "validation": {
+      "files": {
+        "drums": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.4740307331085205,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -27.233109350724884,
+          "sha256": "abf80c7abcc7b92d7525691c131b6354e14088674e403d061e4afcf35e3b7bcd",
+          "errors": [],
+          "warnings": []
+        },
+        "bass": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.2932112216949463,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -25.242586423220786,
+          "sha256": "de0aaad39b51fa1607eda3961944caeb2271df01a6c542ac58d7dd9153b010c8",
+          "errors": [],
+          "warnings": []
+        },
+        "other": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.2684788703918457,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -27.51416192292705,
+          "sha256": "cef52102364dad0a1116aca5615aaea88147ab43c8669634c6fd25ffd9f7f0cc",
+          "errors": [],
+          "warnings": []
+        },
+        "vocals": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.48213279247283936,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -24.184099924299744,
+          "sha256": "10e2469984d7f245daf4cce8cbd8357a46523e2eae32961cb7500e200f6f56e7",
+          "errors": [],
+          "warnings": []
+        },
+        "instrumental": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.6100343465805054,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -21.2233580184399,
+          "sha256": "685b175c3f6bc868ff26515d6f3e4390666d0c4c58df17323492fff6d8ff1e7f",
+          "errors": [],
+          "warnings": []
+        }
+      },
+      "stem_count": 5,
+      "_kinds": {
+        "stem_count": "measured",
+        "valid": "calculated"
+      },
+      "errors": [],
+      "warnings": [],
+      "valid": true
+    },
+    "error": null
+  },
+  {
+    "execution_id": "b6de846ba6a04e1ca18150edb80a8f4f",
+    "model": "htdemucs/residual",
+    "input_id": "Al James - Schoolboy Facination",
+    "kind": "measured",
+    "status": "success",
+    "validation": {
+      "files": {
+        "drums": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.4740307331085205,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -27.233109350724884,
+          "sha256": "abf80c7abcc7b92d7525691c131b6354e14088674e403d061e4afcf35e3b7bcd",
+          "errors": [],
+          "warnings": []
+        },
+        "bass": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.2932112216949463,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -25.242586423220786,
+          "sha256": "de0aaad39b51fa1607eda3961944caeb2271df01a6c542ac58d7dd9153b010c8",
+          "errors": [],
+          "warnings": []
+        },
+        "other": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.2684788703918457,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -27.51416192292705,
+          "sha256": "cef52102364dad0a1116aca5615aaea88147ab43c8669634c6fd25ffd9f7f0cc",
+          "errors": [],
+          "warnings": []
+        },
+        "vocals": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.48213279247283936,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -24.184099924299744,
+          "sha256": "10e2469984d7f245daf4cce8cbd8357a46523e2eae32961cb7500e200f6f56e7",
+          "errors": [],
+          "warnings": []
+        },
+        "instrumental": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.6100343465805054,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -21.2233580184399,
+          "sha256": "685b175c3f6bc868ff26515d6f3e4390666d0c4c58df17323492fff6d8ff1e7f",
+          "errors": [],
+          "warnings": []
+        }
+      },
+      "stem_count": 5,
+      "_kinds": {
+        "stem_count": "measured",
+        "valid": "calculated"
+      },
+      "errors": [],
+      "warnings": [],
+      "valid": true
+    },
+    "error": null
+  },
+  {
+    "execution_id": "a1432d5caaac4f65913a2b5f8b95c5fc",
+    "model": "htdemucs_ft/residual",
+    "input_id": "AM Contra - Heart Peripheral",
+    "kind": "warmup",
+    "status": "success",
+    "validation": {
+      "files": {
+        "drums": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.5169293880462646,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -22.362545435586757,
+          "sha256": "988dc9a8eb095f379e6a8c6babefe32b64fe3bdea0fcb4f37601d5ad49ae7038",
+          "errors": [],
+          "warnings": []
+        },
+        "bass": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.22149038314819336,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -26.798889666065648,
+          "sha256": "0d05a5902cb43e485885f7c06145baaf75e502aefb122738da90885b74c2801e",
+          "errors": [],
+          "warnings": []
+        },
+        "other": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.33953261375427246,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -36.05963985353513,
+          "sha256": "e26da4906ab5f9c8a40f622f11e7b4f2fa8ef05e2368cd4bb699dfa6af0cc9d2",
+          "errors": [],
+          "warnings": []
+        },
+        "vocals": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.3940854072570801,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -24.875885246618154,
+          "sha256": "a43365c0d9c2613e911515272eeafaf58e74c92e28614cbd95acfa7e05e34456",
+          "errors": [],
+          "warnings": []
+        },
+        "instrumental": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.5893673896789551,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -20.488645325067765,
+          "sha256": "59a8d22713f9ff9a4c36ce0dbe0d4a3a12f111fb21b8dc03c767f62fed904ff1",
+          "errors": [],
+          "warnings": []
+        }
+      },
+      "stem_count": 5,
+      "_kinds": {
+        "stem_count": "measured",
+        "valid": "calculated"
+      },
+      "errors": [],
+      "warnings": [],
+      "valid": true
+    },
+    "error": null
+  },
+  {
+    "execution_id": "dda005c789c04e639e8f7b9350fe345a",
+    "model": "htdemucs_ft/residual",
+    "input_id": "AM Contra - Heart Peripheral",
+    "kind": "measured",
+    "status": "success",
+    "validation": {
+      "files": {
+        "drums": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.5169293880462646,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -22.362545435586757,
+          "sha256": "988dc9a8eb095f379e6a8c6babefe32b64fe3bdea0fcb4f37601d5ad49ae7038",
+          "errors": [],
+          "warnings": []
+        },
+        "bass": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.22149038314819336,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -26.798889666065648,
+          "sha256": "0d05a5902cb43e485885f7c06145baaf75e502aefb122738da90885b74c2801e",
+          "errors": [],
+          "warnings": []
+        },
+        "other": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.33953261375427246,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -36.05963985353513,
+          "sha256": "e26da4906ab5f9c8a40f622f11e7b4f2fa8ef05e2368cd4bb699dfa6af0cc9d2",
+          "errors": [],
+          "warnings": []
+        },
+        "vocals": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.3940854072570801,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -24.875885246618154,
+          "sha256": "a43365c0d9c2613e911515272eeafaf58e74c92e28614cbd95acfa7e05e34456",
+          "errors": [],
+          "warnings": []
+        },
+        "instrumental": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.5893673896789551,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -20.488645325067765,
+          "sha256": "59a8d22713f9ff9a4c36ce0dbe0d4a3a12f111fb21b8dc03c767f62fed904ff1",
+          "errors": [],
+          "warnings": []
+        }
+      },
+      "stem_count": 5,
+      "_kinds": {
+        "stem_count": "measured",
+        "valid": "calculated"
+      },
+      "errors": [],
+      "warnings": [],
+      "valid": true
+    },
+    "error": null
+  },
+  {
+    "execution_id": "c8f6ed031d4a4506a17223e819391bee",
+    "model": "htdemucs_ft/residual",
+    "input_id": "AM Contra - Heart Peripheral",
+    "kind": "measured",
+    "status": "success",
+    "validation": {
+      "files": {
+        "drums": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.5169293880462646,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -22.362545435586757,
+          "sha256": "988dc9a8eb095f379e6a8c6babefe32b64fe3bdea0fcb4f37601d5ad49ae7038",
+          "errors": [],
+          "warnings": []
+        },
+        "bass": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.22149038314819336,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -26.798889666065648,
+          "sha256": "0d05a5902cb43e485885f7c06145baaf75e502aefb122738da90885b74c2801e",
+          "errors": [],
+          "warnings": []
+        },
+        "other": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.33953261375427246,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -36.05963985353513,
+          "sha256": "e26da4906ab5f9c8a40f622f11e7b4f2fa8ef05e2368cd4bb699dfa6af0cc9d2",
+          "errors": [],
+          "warnings": []
+        },
+        "vocals": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.3940854072570801,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -24.875885246618154,
+          "sha256": "a43365c0d9c2613e911515272eeafaf58e74c92e28614cbd95acfa7e05e34456",
+          "errors": [],
+          "warnings": []
+        },
+        "instrumental": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.5893673896789551,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -20.488645325067765,
+          "sha256": "59a8d22713f9ff9a4c36ce0dbe0d4a3a12f111fb21b8dc03c767f62fed904ff1",
+          "errors": [],
+          "warnings": []
+        }
+      },
+      "stem_count": 5,
+      "_kinds": {
+        "stem_count": "measured",
+        "valid": "calculated"
+      },
+      "errors": [],
+      "warnings": [],
+      "valid": true
+    },
+    "error": null
+  },
+  {
+    "execution_id": "0d31811387884c63a059706657c90da7",
+    "model": "htdemucs_ft/residual",
+    "input_id": "AM Contra - Heart Peripheral",
+    "kind": "measured",
+    "status": "success",
+    "validation": {
+      "files": {
+        "drums": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.5169293880462646,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -22.362545435586757,
+          "sha256": "988dc9a8eb095f379e6a8c6babefe32b64fe3bdea0fcb4f37601d5ad49ae7038",
+          "errors": [],
+          "warnings": []
+        },
+        "bass": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.22149038314819336,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -26.798889666065648,
+          "sha256": "0d05a5902cb43e485885f7c06145baaf75e502aefb122738da90885b74c2801e",
+          "errors": [],
+          "warnings": []
+        },
+        "other": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.33953261375427246,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -36.05963985353513,
+          "sha256": "e26da4906ab5f9c8a40f622f11e7b4f2fa8ef05e2368cd4bb699dfa6af0cc9d2",
+          "errors": [],
+          "warnings": []
+        },
+        "vocals": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.3940854072570801,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -24.875885246618154,
+          "sha256": "a43365c0d9c2613e911515272eeafaf58e74c92e28614cbd95acfa7e05e34456",
+          "errors": [],
+          "warnings": []
+        },
+        "instrumental": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.5893673896789551,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -20.488645325067765,
+          "sha256": "59a8d22713f9ff9a4c36ce0dbe0d4a3a12f111fb21b8dc03c767f62fed904ff1",
+          "errors": [],
+          "warnings": []
+        }
+      },
+      "stem_count": 5,
+      "_kinds": {
+        "stem_count": "measured",
+        "valid": "calculated"
+      },
+      "errors": [],
+      "warnings": [],
+      "valid": true
+    },
+    "error": null
+  },
+  {
+    "execution_id": "b29347caa97744fd8bdc2858c17e394f",
+    "model": "htdemucs_ft/residual",
+    "input_id": "Al James - Schoolboy Facination",
+    "kind": "measured",
+    "status": "success",
+    "validation": {
+      "files": {
+        "drums": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.44262373447418213,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -27.300491360192755,
+          "sha256": "5c26b0481e869186bc7c02c6bd444feefa31b56a0b6831b20d316b7fae3166dc",
+          "errors": [],
+          "warnings": []
+        },
+        "bass": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.2809814214706421,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -25.361295312622914,
+          "sha256": "288aed5d88b824b93521e1b275d7b10a57e67871900413cc16d737414003e668",
+          "errors": [],
+          "warnings": []
+        },
+        "other": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.2721933126449585,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -27.240943339313205,
+          "sha256": "481960cabc15dee925269593c95d60790e14f961b3b2d35ef8cd92622e806908",
+          "errors": [],
+          "warnings": []
+        },
+        "vocals": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.47679972648620605,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -24.159901539967183,
+          "sha256": "22758eb3f1a6df1a7ab5994ed7b61c6d0d92e52d0851fedce51464c747e5d060",
+          "errors": [],
+          "warnings": []
+        },
+        "instrumental": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.6102218627929688,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -21.18012443529453,
+          "sha256": "ae54c93e33d19b8bae665a856db492068f3b6b7d04f670b788d14ffee5203712",
+          "errors": [],
+          "warnings": []
+        }
+      },
+      "stem_count": 5,
+      "_kinds": {
+        "stem_count": "measured",
+        "valid": "calculated"
+      },
+      "errors": [],
+      "warnings": [],
+      "valid": true
+    },
+    "error": null
+  },
+  {
+    "execution_id": "cae1a0838b77421d9073a2e5841263a9",
+    "model": "htdemucs_ft/residual",
+    "input_id": "Al James - Schoolboy Facination",
+    "kind": "measured",
+    "status": "success",
+    "validation": {
+      "files": {
+        "drums": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.44262373447418213,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -27.300491360192755,
+          "sha256": "5c26b0481e869186bc7c02c6bd444feefa31b56a0b6831b20d316b7fae3166dc",
+          "errors": [],
+          "warnings": []
+        },
+        "bass": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.2809814214706421,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -25.361295312622914,
+          "sha256": "288aed5d88b824b93521e1b275d7b10a57e67871900413cc16d737414003e668",
+          "errors": [],
+          "warnings": []
+        },
+        "other": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.2721933126449585,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -27.240943339313205,
+          "sha256": "481960cabc15dee925269593c95d60790e14f961b3b2d35ef8cd92622e806908",
+          "errors": [],
+          "warnings": []
+        },
+        "vocals": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.47679972648620605,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -24.159901539967183,
+          "sha256": "22758eb3f1a6df1a7ab5994ed7b61c6d0d92e52d0851fedce51464c747e5d060",
+          "errors": [],
+          "warnings": []
+        },
+        "instrumental": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.6102218627929688,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -21.18012443529453,
+          "sha256": "ae54c93e33d19b8bae665a856db492068f3b6b7d04f670b788d14ffee5203712",
+          "errors": [],
+          "warnings": []
+        }
+      },
+      "stem_count": 5,
+      "_kinds": {
+        "stem_count": "measured",
+        "valid": "calculated"
+      },
+      "errors": [],
+      "warnings": [],
+      "valid": true
+    },
+    "error": null
+  },
+  {
+    "execution_id": "2b3b6e6780d741a497d7361b77561fdb",
+    "model": "htdemucs_ft/residual",
+    "input_id": "Al James - Schoolboy Facination",
+    "kind": "measured",
+    "status": "success",
+    "validation": {
+      "files": {
+        "drums": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.44262373447418213,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -27.300491360192755,
+          "sha256": "5c26b0481e869186bc7c02c6bd444feefa31b56a0b6831b20d316b7fae3166dc",
+          "errors": [],
+          "warnings": []
+        },
+        "bass": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.2809814214706421,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -25.361295312622914,
+          "sha256": "288aed5d88b824b93521e1b275d7b10a57e67871900413cc16d737414003e668",
+          "errors": [],
+          "warnings": []
+        },
+        "other": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.2721933126449585,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -27.240943339313205,
+          "sha256": "481960cabc15dee925269593c95d60790e14f961b3b2d35ef8cd92622e806908",
+          "errors": [],
+          "warnings": []
+        },
+        "vocals": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.47679972648620605,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -24.159901539967183,
+          "sha256": "22758eb3f1a6df1a7ab5994ed7b61c6d0d92e52d0851fedce51464c747e5d060",
+          "errors": [],
+          "warnings": []
+        },
+        "instrumental": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.6102218627929688,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -21.18012443529453,
+          "sha256": "ae54c93e33d19b8bae665a856db492068f3b6b7d04f670b788d14ffee5203712",
+          "errors": [],
+          "warnings": []
+        }
+      },
+      "stem_count": 5,
+      "_kinds": {
+        "stem_count": "measured",
+        "valid": "calculated"
+      },
+      "errors": [],
+      "warnings": [],
+      "valid": true
+    },
+    "error": null
+  },
+  {
+    "execution_id": "a125cc0617d24d91b9d02a2807bdb16d",
+    "model": "center_cancel",
+    "input_id": "AM Contra - Heart Peripheral",
+    "kind": "warmup",
+    "status": "success",
+    "validation": {
+      "files": {
+        "instrumental": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.3214263916015625,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -28.898018070704975,
+          "sha256": "7632789a7f6c1218528131a42b790eba2206c279f7bc0b700d1ba6cf143c7102",
+          "errors": [],
+          "warnings": []
+        },
+        "vocals": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.9339141845703125,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -18.471803581876344,
+          "sha256": "08d9123acc6b3cf4701cae4cd1af626cc673d8408ae2345026f45dbdb858dd3c",
+          "errors": [],
+          "warnings": []
+        }
+      },
+      "stem_count": 2,
+      "_kinds": {
+        "stem_count": "measured",
+        "valid": "calculated"
+      },
+      "errors": [],
+      "warnings": [],
+      "valid": true
+    },
+    "error": null
+  },
+  {
+    "execution_id": "4a86cb2015a145cd8c0a803349e3eb49",
+    "model": "center_cancel",
+    "input_id": "AM Contra - Heart Peripheral",
+    "kind": "measured",
+    "status": "success",
+    "validation": {
+      "files": {
+        "instrumental": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.3214263916015625,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -28.898018070704975,
+          "sha256": "7632789a7f6c1218528131a42b790eba2206c279f7bc0b700d1ba6cf143c7102",
+          "errors": [],
+          "warnings": []
+        },
+        "vocals": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.9339141845703125,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -18.471803581876344,
+          "sha256": "08d9123acc6b3cf4701cae4cd1af626cc673d8408ae2345026f45dbdb858dd3c",
+          "errors": [],
+          "warnings": []
+        }
+      },
+      "stem_count": 2,
+      "_kinds": {
+        "stem_count": "measured",
+        "valid": "calculated"
+      },
+      "errors": [],
+      "warnings": [],
+      "valid": true
+    },
+    "error": null
+  },
+  {
+    "execution_id": "0cd24b4fac7f448ba043a9ef54bfb96d",
+    "model": "center_cancel",
+    "input_id": "AM Contra - Heart Peripheral",
+    "kind": "measured",
+    "status": "success",
+    "validation": {
+      "files": {
+        "instrumental": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.3214263916015625,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -28.898018070704975,
+          "sha256": "7632789a7f6c1218528131a42b790eba2206c279f7bc0b700d1ba6cf143c7102",
+          "errors": [],
+          "warnings": []
+        },
+        "vocals": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.9339141845703125,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -18.471803581876344,
+          "sha256": "08d9123acc6b3cf4701cae4cd1af626cc673d8408ae2345026f45dbdb858dd3c",
+          "errors": [],
+          "warnings": []
+        }
+      },
+      "stem_count": 2,
+      "_kinds": {
+        "stem_count": "measured",
+        "valid": "calculated"
+      },
+      "errors": [],
+      "warnings": [],
+      "valid": true
+    },
+    "error": null
+  },
+  {
+    "execution_id": "97d15aadf6ad4820a87836fbc6445efe",
+    "model": "center_cancel",
+    "input_id": "AM Contra - Heart Peripheral",
+    "kind": "measured",
+    "status": "success",
+    "validation": {
+      "files": {
+        "instrumental": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.3214263916015625,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -28.898018070704975,
+          "sha256": "7632789a7f6c1218528131a42b790eba2206c279f7bc0b700d1ba6cf143c7102",
+          "errors": [],
+          "warnings": []
+        },
+        "vocals": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.9339141845703125,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -18.471803581876344,
+          "sha256": "08d9123acc6b3cf4701cae4cd1af626cc673d8408ae2345026f45dbdb858dd3c",
+          "errors": [],
+          "warnings": []
+        }
+      },
+      "stem_count": 2,
+      "_kinds": {
+        "stem_count": "measured",
+        "valid": "calculated"
+      },
+      "errors": [],
+      "warnings": [],
+      "valid": true
+    },
+    "error": null
+  },
+  {
+    "execution_id": "6e5bd0c7d7c540d2b2ffb8c4e942702f",
+    "model": "center_cancel",
+    "input_id": "Al James - Schoolboy Facination",
+    "kind": "measured",
+    "status": "success",
+    "validation": {
+      "files": {
+        "instrumental": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.287200927734375,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -27.557811564545936,
+          "sha256": "6e2d2261f248577cc48bf8bdc657aa1436f747eba818192ae365995feaaeab7f",
+          "errors": [],
+          "warnings": []
+        },
+        "vocals": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.760223388671875,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -18.38691323908579,
+          "sha256": "44d85957499c7d159008bdc6abb551619e8061408ad8cfff9bb444387a06bbc6",
+          "errors": [],
+          "warnings": []
+        }
+      },
+      "stem_count": 2,
+      "_kinds": {
+        "stem_count": "measured",
+        "valid": "calculated"
+      },
+      "errors": [],
+      "warnings": [],
+      "valid": true
+    },
+    "error": null
+  },
+  {
+    "execution_id": "d2c9679c2e48472e947efd2871811d7b",
+    "model": "center_cancel",
+    "input_id": "Al James - Schoolboy Facination",
+    "kind": "measured",
+    "status": "success",
+    "validation": {
+      "files": {
+        "instrumental": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.287200927734375,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -27.557811564545936,
+          "sha256": "6e2d2261f248577cc48bf8bdc657aa1436f747eba818192ae365995feaaeab7f",
+          "errors": [],
+          "warnings": []
+        },
+        "vocals": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.760223388671875,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -18.38691323908579,
+          "sha256": "44d85957499c7d159008bdc6abb551619e8061408ad8cfff9bb444387a06bbc6",
+          "errors": [],
+          "warnings": []
+        }
+      },
+      "stem_count": 2,
+      "_kinds": {
+        "stem_count": "measured",
+        "valid": "calculated"
+      },
+      "errors": [],
+      "warnings": [],
+      "valid": true
+    },
+    "error": null
+  },
+  {
+    "execution_id": "0bd2bb26ced34c3590490fa69e66bda1",
+    "model": "center_cancel",
+    "input_id": "Al James - Schoolboy Facination",
+    "kind": "measured",
+    "status": "success",
+    "validation": {
+      "files": {
+        "instrumental": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.287200927734375,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -27.557811564545936,
+          "sha256": "6e2d2261f248577cc48bf8bdc657aa1436f747eba818192ae365995feaaeab7f",
+          "errors": [],
+          "warnings": []
+        },
+        "vocals": {
+          "file_size_bytes": 5292044,
+          "_kinds": {
+            "file_size_bytes": "measured",
+            "format": "measured",
+            "sample_rate": "measured",
+            "channels": "measured",
+            "duration_s": "measured",
+            "frames": "measured",
+            "peak_amplitude": "measured",
+            "clipped_sample_fraction": "measured",
+            "rms_dbfs": "measured",
+            "sha256": "measured"
+          },
+          "_units": {
+            "file_size_bytes": "bytes",
+            "duration_s": "s",
+            "rms_dbfs": "dBFS"
+          },
+          "format": "WAV",
+          "sample_rate": 44100,
+          "channels": 2,
+          "duration_s": 20.0,
+          "frames": 882000,
+          "peak_amplitude": 0.760223388671875,
+          "clipped_sample_fraction": 0.0,
+          "rms_dbfs": -18.38691323908579,
+          "sha256": "44d85957499c7d159008bdc6abb551619e8061408ad8cfff9bb444387a06bbc6",
+          "errors": [],
+          "warnings": []
+        }
+      },
+      "stem_count": 2,
+      "_kinds": {
+        "stem_count": "measured",
+        "valid": "calculated"
+      },
+      "errors": [],
+      "warnings": [],
+      "valid": true
+    },
+    "error": null
+  }
+]

@@ -1,0 +1,622 @@
+{
+  "execution_id": "663f80b9d18e4767926b90400820b333",
+  "model": "htdemucs/residual",
+  "input_id": "AM Contra - Heart Peripheral",
+  "kind": "measured",
+  "rep": 1,
+  "started_utc": "2026-11-05T08:34:13.828364+00:00",
+  "status": "success",
+  "error": null,
+  "stages": [
+    {
+      "name": "preprocessing",
+      "status": "success",
+      "error": null,
+      "duration_s": 0.0132314,
+      "sub_durations_s": {
+        "channel_conversion": 7.9e-06,
+        "normalization": 0.0127005
+      },
+      "sub_unavailable": {
+        "resampling": "not needed: input already 44100 Hz",
+        "padding": "performed inside demucs.apply_model; not separable without modifying inference",
+        "chunk_preparation": "segmenting is performed inside demucs.apply_model; see inference.non_forward_overhead"
+      },
+      "info": {
+        "input_tensor_shape": [
+          2,
+          882000
+        ]
+      },
+      "n_chunks": 0,
+      "start_offset_s": 222.1840096
+    },
+    {
+      "name": "inference",
+      "status": "success",
+      "error": null,
+      "duration_s": 22.3091749,
+      "sub_durations_s": {},
+      "sub_unavailable": {},
+      "info": {
+        "chunk_definition": "one chunk = one forward() call of one (sub)model on one segment; count = segments x shifts x bag members",
+        "output_tensor_shape": [
+          4,
+          2,
+          882000
+        ]
+      },
+      "n_chunks": 4,
+      "start_offset_s": 222.2151274
+    },
+    {
+      "name": "post_processing",
+      "status": "success",
+      "error": null,
+      "duration_s": 0.2001645,
+      "sub_durations_s": {
+        "output_normalization": 0.0168874,
+        "stem_reconstruction": 0.0127071,
+        "resample_to_input_rate_and_fit_length": 0.0109893,
+        "audio_encoding": 0.1580162
+      },
+      "sub_unavailable": {
+        "chunk_reconstruction": "performed inside demucs.apply_model; included in inference.non_forward_overhead",
+        "overlap_add": "performed inside demucs.apply_model; included in inference.non_forward_overhead"
+      },
+      "info": {},
+      "n_chunks": 0,
+      "start_offset_s": 244.553614
+    },
+    {
+      "name": "output_validation",
+      "status": "success",
+      "error": null,
+      "duration_s": 0.4172698,
+      "sub_durations_s": {},
+      "sub_unavailable": {},
+      "info": {},
+      "n_chunks": 0,
+      "start_offset_s": 244.7910996
+    },
+    {
+      "name": "quality_evaluation",
+      "status": "success",
+      "error": null,
+      "duration_s": 2.6139373,
+      "sub_durations_s": {},
+      "sub_unavailable": {},
+      "info": {},
+      "n_chunks": 0,
+      "start_offset_s": 245.2284916
+    }
+  ],
+  "ram_available_before_mb": 2400.01171875,
+  "runtime": {
+    "device": "cpu",
+    "threads": 4,
+    "precision": "FP32",
+    "backend": "PyTorch eager"
+  },
+  "model_load_time_s": 1.5357909,
+  "timings": {
+    "audio_duration_s": 20.0,
+    "_kinds": {
+      "audio_duration_s": "measured",
+      "preprocessing_total_s": "measured",
+      "inference_s": "measured",
+      "postprocessing_total_s": "measured",
+      "audio_encoding_s": "measured",
+      "n_chunks": "measured",
+      "chunk_mean_s": "measured",
+      "chunk_median_s": "measured",
+      "chunk_min_s": "measured",
+      "chunk_max_s": "measured",
+      "non_forward_overhead_s": "estimated",
+      "rtf": "calculated",
+      "throughput_x_realtime": "calculated",
+      "inference_per_audio_minute_s": "calculated",
+      "pipeline_excl_load_s": "calculated",
+      "pipeline_incl_load_s": "calculated",
+      "e2e_rtf_excl_load": "calculated",
+      "e2e_rtf_incl_load": "calculated"
+    },
+    "_units": {
+      "audio_duration_s": "s",
+      "preprocessing_total_s": "s",
+      "inference_s": "s",
+      "postprocessing_total_s": "s",
+      "audio_encoding_s": "s",
+      "chunk_mean_s": "s",
+      "chunk_median_s": "s",
+      "chunk_min_s": "s",
+      "chunk_max_s": "s",
+      "non_forward_overhead_s": "s",
+      "throughput_x_realtime": "x real time",
+      "inference_per_audio_minute_s": "s per audio minute",
+      "pipeline_excl_load_s": "s",
+      "pipeline_incl_load_s": "s"
+    },
+    "preprocessing_total_s": 0.0132314,
+    "inference_s": 22.3091749,
+    "postprocessing_total_s": 0.2001645,
+    "preprocessing_sub_s": {
+      "channel_conversion": 7.9e-06,
+      "normalization": 0.0127005
+    },
+    "preprocessing_sub_unavailable": {
+      "resampling": "not needed: input already 44100 Hz",
+      "padding": "performed inside demucs.apply_model; not separable without modifying inference",
+      "chunk_preparation": "segmenting is performed inside demucs.apply_model; see inference.non_forward_overhead"
+    },
+    "inference_sub_s": {},
+    "inference_sub_unavailable": {},
+    "postprocessing_sub_s": {
+      "output_normalization": 0.0168874,
+      "stem_reconstruction": 0.0127071,
+      "resample_to_input_rate_and_fit_length": 0.0109893,
+      "audio_encoding": 0.1580162
+    },
+    "postprocessing_sub_unavailable": {
+      "chunk_reconstruction": "performed inside demucs.apply_model; included in inference.non_forward_overhead",
+      "overlap_add": "performed inside demucs.apply_model; included in inference.non_forward_overhead"
+    },
+    "audio_encoding_s": 0.1580162,
+    "n_chunks": 4,
+    "chunk_mean_s": 5.548356200000853,
+    "chunk_median_s": 5.4785754999975325,
+    "chunk_min_s": 5.018059299996821,
+    "chunk_max_s": 6.218214500011527,
+    "non_forward_overhead_s": 0.11575009999658548,
+    "non_forward_overhead_note": "estimated = inference time - sum of forward() times: chunk splitting, padding and overlap-add inside the model's apply routine, plus hook overhead",
+    "rtf": 1.115458745,
+    "throughput_x_realtime": 0.8964921423427453,
+    "inference_per_audio_minute_s": 66.9275247,
+    "pipeline_excl_load_s": 22.522570799999997,
+    "pipeline_incl_load_s": 24.058361699999995,
+    "e2e_rtf_excl_load": 1.1261285399999998,
+    "e2e_rtf_incl_load": 1.2029180849999999
+  },
+  "validation": {
+    "files": {
+      "drums": {
+        "file_size_bytes": 5292044,
+        "_kinds": {
+          "file_size_bytes": "measured",
+          "format": "measured",
+          "sample_rate": "measured",
+          "channels": "measured",
+          "duration_s": "measured",
+          "frames": "measured",
+          "peak_amplitude": "measured",
+          "clipped_sample_fraction": "measured",
+          "rms_dbfs": "measured",
+          "sha256": "measured"
+        },
+        "_units": {
+          "file_size_bytes": "bytes",
+          "duration_s": "s",
+          "rms_dbfs": "dBFS"
+        },
+        "format": "WAV",
+        "sample_rate": 44100,
+        "channels": 2,
+        "duration_s": 20.0,
+        "frames": 882000,
+        "peak_amplitude": 0.5407897233963013,
+        "clipped_sample_fraction": 0.0,
+        "rms_dbfs": -22.25900559434834,
+        "sha256": "a117dce5754f6772d87e15fe7b66aab33c63967d54d13442167045126e728942",
+        "errors": [],
+        "warnings": []
+      }
+    },
+    "stem_count": 5,
+    "_kinds": {
+      "stem_count": "measured",
+      "valid": "calculated"
+    },
+    "errors": [],
+    "warnings": [],
+    "valid": true
+  },
+  "quality": {
+    "reference_free": {
+      "reconstruction_error_db": -119.65852596125357,
+      "_kinds": {
+        "reconstruction_error_db": "calculated",
+        "instrumental_mixture_correlation": "calculated",
+        "vocal_leakage_proxy_spectral_corr": "estimated",
+        "vocal_stem_level_vs_mixture": "calculated",
+        "vocal_band_retention_db": "calculated",
+        "high_band_retention_db": "calculated",
+        "noise_floor_dbfs": "measured",
+        "loudness_variation_db_std": "measured",
+        "loudness_variation_db_std_mixture": "measured",
+        "clipped_sample_fraction": "measured",
+        "peak_amplitude": "measured"
+      },
+      "_units": {
+        "reconstruction_error_db": "dB",
+        "vocal_band_retention_db": "dB",
+        "high_band_retention_db": "dB",
+        "noise_floor_dbfs": "dBFS",
+        "loudness_variation_db_std": "dB",
+        "loudness_variation_db_std_mixture": "dB"
+      },
+      "reconstruction_error_note": "energy of mixture - (instrumental + vocals) relative to the mixture; ~0 stems partition the mixture (lower = more consistent). Not a quality score by itself.",
+      "instrumental_mixture_correlation": 0.8621699956782299,
+      "instrumental_preservation_note": "PROXY: high correlation with the mixture suggests the instrumental was kept; it also rises if vocals leak. Interpret together with leakage proxy.",
+      "vocal_leakage_proxy_spectral_corr": 0.028037165508427567,
+      "vocal_leakage_note": "PROXY: correlation between the instrumental's and the model's own vocal estimate's STFT magnitudes. It depends on the model's vocal estimate, so it cannot detect leakage the model failed to detect. Lower is better.",
+      "vocal_stem_level_vs_mixture": 0.5069981160560181,
+      "vocal_preservation_note": "PROXY: RMS of the vocal stem relative to the mixture; near 0 may mean vocals were lost, not that they were well separated.",
+      "vocal_band_retention_db": -6.840629577636719,
+      "vocal_band_note": "PROXY: instrumental/mixture energy ratio in 200-4000 Hz. Strongly negative = over-suppression or vocals removed; ~0 = band unchanged.",
+      "high_band_retention_db": -0.7681617736816406,
+      "distortion_note": "PROXY for unwanted spectral attenuation: 8-20 kHz retention vs the mixture (vocals contribute little there).",
+      "noise_floor_dbfs": -34.34271240234375,
+      "loudness_variation_db_std": 0.8864849209785461,
+      "loudness_variation_db_std_mixture": 1.124334454536438,
+      "clipped_sample_fraction": 0.0,
+      "peak_amplitude": 0.5889600515365601,
+      "subjective_evaluation": "not part of automatic measurement; see human evaluation (rubric in quality.json)"
+    },
+    "reference_based": {
+      "per_stem": {
+        "drums": {
+          "sdr_db": 11.327369257293771,
+          "_kinds": {
+            "sdr_db": "calculated",
+            "si_sdr_db": "calculated",
+            "sdr_baseline_mixture_db": "calculated",
+            "si_sdr_baseline_mixture_db": "calculated",
+            "sdr_improvement_db": "calculated",
+            "si_sdr_improvement_db": "calculated",
+            "sir_db": "calculated",
+            "sar_db": "calculated",
+            "interference_gain": "calculated"
+          },
+          "_units": {
+            "sdr_db": "dB",
+            "si_sdr_db": "dB",
+            "sdr_baseline_mixture_db": "dB",
+            "si_sdr_baseline_mixture_db": "dB",
+            "sdr_improvement_db": "dB",
+            "si_sdr_improvement_db": "dB",
+            "sir_db": "dB",
+            "sar_db": "dB",
+            "interference_gain": "fraction of the other source's amplitude remaining"
+          },
+          "si_sdr_db": 11.03331944774321,
+          "sdr_baseline_mixture_db": -0.2314426699690121,
+          "si_sdr_baseline_mixture_db": -0.20196818148852091,
+          "sdr_improvement_db": 11.558811927262783,
+          "si_sdr_improvement_db": 11.235287629231731,
+          "sir_db": 21.3682808301715,
+          "sar_db": 11.484064820401649,
+          "interference_gain": 0.0790329737411712
+        },
+        "bass": {
+          "sdr_db": -4.798120879056763,
+          "_kinds": {
+            "sdr_db": "calculated",
+            "si_sdr_db": "calculated",
+            "sdr_baseline_mixture_db": "calculated",
+            "si_sdr_baseline_mixture_db": "calculated",
+            "sdr_improvement_db": "calculated",
+            "si_sdr_improvement_db": "calculated",
+            "sir_db": "calculated",
+            "sar_db": "calculated",
+            "interference_gain": "calculated"
+          },
+          "_units": {
+            "sdr_db": "dB",
+            "si_sdr_db": "dB",
+            "sdr_baseline_mixture_db": "dB",
+            "si_sdr_baseline_mixture_db": "dB",
+            "sdr_improvement_db": "dB",
+            "si_sdr_improvement_db": "dB",
+            "sir_db": "dB",
+            "sar_db": "dB",
+            "interference_gain": "fraction of the other source's amplitude remaining"
+          },
+          "si_sdr_db": -8.538276450284418,
+          "sdr_baseline_mixture_db": -12.582339571149198,
+          "si_sdr_baseline_mixture_db": -12.742673504949071,
+          "sdr_improvement_db": 7.784218692092435,
+          "si_sdr_improvement_db": 4.204397054664653,
+          "sir_db": -1.214844540060464,
+          "sar_db": -3.936210293413934,
+          "interference_gain": 0.172570281014645
+        },
+        "other": {
+          "sdr_db": 0.4609848418338874,
+          "_kinds": {
+            "sdr_db": "calculated",
+            "si_sdr_db": "calculated",
+            "sdr_baseline_mixture_db": "calculated",
+            "si_sdr_baseline_mixture_db": "calculated",
+            "sdr_improvement_db": "calculated",
+            "si_sdr_improvement_db": "calculated",
+            "sir_db": "calculated",
+            "sar_db": "calculated",
+            "interference_gain": "calculated"
+          },
+          "_units": {
+            "sdr_db": "dB",
+            "si_sdr_db": "dB",
+            "sdr_baseline_mixture_db": "dB",
+            "si_sdr_baseline_mixture_db": "dB",
+            "sdr_improvement_db": "dB",
+            "si_sdr_improvement_db": "dB",
+            "sir_db": "dB",
+            "sar_db": "dB",
+            "interference_gain": "fraction of the other source's amplitude remaining"
+          },
+          "si_sdr_db": -9.402657390025412,
+          "sdr_baseline_mixture_db": -6.506586824408487,
+          "si_sdr_baseline_mixture_db": -6.504858523081704,
+          "sdr_improvement_db": 6.967571666242375,
+          "si_sdr_improvement_db": -2.8977988669437087,
+          "sir_db": 14.662309458294235,
+          "sar_db": -9.239848575130097,
+          "interference_gain": 0.00767317574266775
+        },
+        "vocals": {
+          "sdr_db": 12.181103601681759,
+          "_kinds": {
+            "sdr_db": "calculated",
+            "si_sdr_db": "calculated",
+            "sdr_baseline_mixture_db": "calculated",
+            "si_sdr_baseline_mixture_db": "calculated",
+            "sdr_improvement_db": "calculated",
+            "si_sdr_improvement_db": "calculated",
+            "sir_db": "calculated",
+            "sar_db": "calculated",
+            "interference_gain": "calculated"
+          },
+          "_units": {
+            "sdr_db": "dB",
+            "si_sdr_db": "dB",
+            "sdr_baseline_mixture_db": "dB",
+            "si_sdr_baseline_mixture_db": "dB",
+            "sdr_improvement_db": "dB",
+            "si_sdr_improvement_db": "dB",
+            "sir_db": "dB",
+            "sar_db": "dB",
+            "interference_gain": "fraction of the other source's amplitude remaining"
+          },
+          "si_sdr_db": 11.918265083301296,
+          "sdr_baseline_mixture_db": -4.115949659213717,
+          "si_sdr_baseline_mixture_db": -4.127253044642906,
+          "sdr_improvement_db": 16.297053260895474,
+          "si_sdr_improvement_db": 16.045518127944202,
+          "sir_db": 29.49353494707823,
+          "sar_db": 11.999945570441842,
+          "interference_gain": 0.019398265173942476
+        },
+        "instrumental": {
+          "sdr_db": 16.29787234853891,
+          "_kinds": {
+            "sdr_db": "calculated",
+            "si_sdr_db": "calculated",
+            "sdr_baseline_mixture_db": "calculated",
+            "si_sdr_baseline_mixture_db": "calculated",
+            "sdr_improvement_db": "calculated",
+            "si_sdr_improvement_db": "calculated",
+            "sir_db": "calculated",
+            "sar_db": "calculated",
+            "interference_gain": "calculated"
+          },
+          "_units": {
+            "sdr_db": "dB",
+            "si_sdr_db": "dB",
+            "sdr_baseline_mixture_db": "dB",
+            "si_sdr_baseline_mixture_db": "dB",
+            "sdr_improvement_db": "dB",
+            "si_sdr_improvement_db": "dB",
+            "sir_db": "dB",
+            "sar_db": "dB",
+            "interference_gain": "fraction of the other source's amplitude remaining"
+          },
+          "si_sdr_db": 16.197830154694277,
+          "sdr_baseline_mixture_db": 4.116936728734989,
+          "si_sdr_baseline_mixture_db": 4.112267230736732,
+          "sdr_improvement_db": 12.180935619803922,
+          "si_sdr_improvement_db": 12.085562923957545,
+          "sir_db": 26.99233236707196,
+          "sar_db": 16.58447084612636,
+          "interference_gain": 0.07041626528367852
+        }
+      },
+      "overall": {
+        "sdr_db": 14.239487975110334,
+        "_kinds": {
+          "sdr_db": "calculated",
+          "si_sdr_db": "calculated",
+          "sdr_improvement_db": "calculated",
+          "si_sdr_improvement_db": "calculated",
+          "sir_db": "calculated",
+          "sar_db": "calculated"
+        },
+        "_units": {
+          "sdr_db": "dB",
+          "si_sdr_db": "dB",
+          "sdr_improvement_db": "dB",
+          "si_sdr_improvement_db": "dB",
+          "sir_db": "dB",
+          "sar_db": "dB"
+        },
+        "si_sdr_db": 14.058047618997787,
+        "sdr_improvement_db": 14.238994440349698,
+        "si_sdr_improvement_db": 14.065540525950873,
+        "sir_db": 28.242933657075096,
+        "sar_db": 14.292208208284102,
+        "aggregation": "mean over stems ['vocals', 'instrumental']"
+      }
+    },
+    "mode": "reference_based + reference_free"
+  },
+  "oom_events": 0,
+  "allocation_failures": 0,
+  "total_execution_time_s": 25.6896501,
+  "resources": {
+    "inference": {
+      "duration_s": 22.314610100002028,
+      "_kinds": {
+        "duration_s": "measured",
+        "cpu_time_s": "measured",
+        "proc_cpu_avg_pct": "calculated",
+        "proc_cpu_avg_pct_of_system": "calculated",
+        "proc_cpu_peak_pct": "measured",
+        "sys_cpu_avg_pct": "measured",
+        "sys_cpu_peak_pct": "measured",
+        "ram_initial_mb": "measured",
+        "ram_avg_mb": "measured",
+        "ram_peak_mb": "measured",
+        "ram_increase_mb": "calculated",
+        "sys_ram_used_avg_mb": "measured",
+        "sys_ram_used_peak_mb": "measured",
+        "cpu_freq_avg_mhz": "measured",
+        "cpu_freq_min_mhz": "measured"
+      },
+      "_units": {
+        "duration_s": "s",
+        "cpu_time_s": "s",
+        "proc_cpu_avg_pct": "% of one core",
+        "proc_cpu_avg_pct_of_system": "% of all logical CPUs",
+        "proc_cpu_peak_pct": "% of one core",
+        "sys_cpu_avg_pct": "% of all logical CPUs",
+        "sys_cpu_peak_pct": "% of all logical CPUs",
+        "ram_initial_mb": "MB (process RSS)",
+        "ram_avg_mb": "MB (process RSS)",
+        "ram_peak_mb": "MB (process RSS)",
+        "ram_increase_mb": "MB",
+        "sys_ram_used_avg_mb": "MB (system)",
+        "sys_ram_used_peak_mb": "MB (system)",
+        "cpu_freq_avg_mhz": "MHz",
+        "cpu_freq_min_mhz": "MHz"
+      },
+      "cpu_time_s": 32.453125,
+      "proc_cpu_avg_pct": 145.43442549326483,
+      "proc_cpu_avg_pct_of_system": 18.179303186658103,
+      "proc_cpu_peak_pct": 387.9029764181557,
+      "sys_cpu_avg_pct": 39.2777108433735,
+      "sys_cpu_peak_pct": 100.0,
+      "ram_initial_mb": 617.5625,
+      "ram_avg_mb": 951.033455882353,
+      "ram_peak_mb": 1199.3203125,
+      "ram_increase_mb": 581.7578125,
+      "sys_ram_used_avg_mb": 14057.205330882352,
+      "sys_ram_used_peak_mb": 14387.5234375,
+      "cpu_freq_avg_mhz": 2496.0,
+      "cpu_freq_min_mhz": 2496.0,
+      "gpu_util_avg": null,
+      "_unavailable": {
+        "gpu_util_avg": "GPU telemetry not available (no NVIDIA GPU / nvidia-smi, or field not exposed)",
+        "gpu_util_peak": "GPU telemetry not available (no NVIDIA GPU / nvidia-smi, or field not exposed)",
+        "gpu_mem_avg": "GPU telemetry not available (no NVIDIA GPU / nvidia-smi, or field not exposed)",
+        "gpu_mem_peak": "GPU telemetry not available (no NVIDIA GPU / nvidia-smi, or field not exposed)",
+        "gpu_temp_avg": "GPU telemetry not available (no NVIDIA GPU / nvidia-smi, or field not exposed)",
+        "gpu_temp_peak": "GPU telemetry not available (no NVIDIA GPU / nvidia-smi, or field not exposed)",
+        "gpu_power_avg": "GPU telemetry not available (no NVIDIA GPU / nvidia-smi, or field not exposed)",
+        "gpu_power_peak": "GPU telemetry not available (no NVIDIA GPU / nvidia-smi, or field not exposed)"
+      },
+      "gpu_util_peak": null,
+      "gpu_mem_avg": null,
+      "gpu_mem_peak": null,
+      "gpu_temp_avg": null,
+      "gpu_temp_peak": null,
+      "gpu_power_avg": null,
+      "gpu_power_peak": null
+    },
+    "pipeline": {
+      "duration_s": 22.57543880000594,
+      "_kinds": {
+        "duration_s": "measured",
+        "cpu_time_s": "measured",
+        "proc_cpu_avg_pct": "calculated",
+        "proc_cpu_avg_pct_of_system": "calculated",
+        "proc_cpu_peak_pct": "measured",
+        "sys_cpu_avg_pct": "measured",
+        "sys_cpu_peak_pct": "measured",
+        "ram_initial_mb": "measured",
+        "ram_avg_mb": "measured",
+        "ram_peak_mb": "measured",
+        "ram_increase_mb": "calculated",
+        "sys_ram_used_avg_mb": "measured",
+        "sys_ram_used_peak_mb": "measured",
+        "cpu_freq_avg_mhz": "measured",
+        "cpu_freq_min_mhz": "measured"
+      },
+      "_units": {
+        "duration_s": "s",
+        "cpu_time_s": "s",
+        "proc_cpu_avg_pct": "% of one core",
+        "proc_cpu_avg_pct_of_system": "% of all logical CPUs",
+        "proc_cpu_peak_pct": "% of one core",
+        "sys_cpu_avg_pct": "% of all logical CPUs",
+        "sys_cpu_peak_pct": "% of all logical CPUs",
+        "ram_initial_mb": "MB (process RSS)",
+        "ram_avg_mb": "MB (process RSS)",
+        "ram_peak_mb": "MB (process RSS)",
+        "ram_increase_mb": "MB",
+        "sys_ram_used_avg_mb": "MB (system)",
+        "sys_ram_used_peak_mb": "MB (system)",
+        "cpu_freq_avg_mhz": "MHz",
+        "cpu_freq_min_mhz": "MHz"
+      },
+      "cpu_time_s": 32.71875,
+      "proc_cpu_avg_pct": 144.93073773605406,
+      "proc_cpu_avg_pct_of_system": 18.116342217006757,
+      "proc_cpu_peak_pct": 387.9029764181557,
+      "sys_cpu_avg_pct": 39.388392857142854,
+      "sys_cpu_peak_pct": 100.0,
+      "ram_initial_mb": 600.734375,
+      "ram_avg_mb": 945.0783854166667,
+      "ram_peak_mb": 1199.3203125,
+      "ram_increase_mb": 598.5859375,
+      "sys_ram_used_avg_mb": 14053.009939236112,
+      "sys_ram_used_peak_mb": 14387.5234375,
+      "cpu_freq_avg_mhz": 2496.0,
+      "cpu_freq_min_mhz": 2496.0,
+      "gpu_util_avg": null,
+      "_unavailable": {
+        "gpu_util_avg": "GPU telemetry not available (no NVIDIA GPU / nvidia-smi, or field not exposed)",
+        "gpu_util_peak": "GPU telemetry not available (no NVIDIA GPU / nvidia-smi, or field not exposed)",
+        "gpu_mem_avg": "GPU telemetry not available (no NVIDIA GPU / nvidia-smi, or field not exposed)",
+        "gpu_mem_peak": "GPU telemetry not available (no NVIDIA GPU / nvidia-smi, or field not exposed)",
+        "gpu_temp_avg": "GPU telemetry not available (no NVIDIA GPU / nvidia-smi, or field not exposed)",
+        "gpu_temp_peak": "GPU telemetry not available (no NVIDIA GPU / nvidia-smi, or field not exposed)",
+        "gpu_power_avg": "GPU telemetry not available (no NVIDIA GPU / nvidia-smi, or field not exposed)",
+        "gpu_power_peak": "GPU telemetry not available (no NVIDIA GPU / nvidia-smi, or field not exposed)"
+      },
+      "gpu_util_peak": null,
+      "gpu_mem_avg": null,
+      "gpu_mem_peak": null,
+      "gpu_temp_avg": null,
+      "gpu_temp_peak": null,
+      "gpu_power_avg": null,
+      "gpu_power_peak": null
+    },
+    "initial": {
+      "proc_rss_mb": 600.734375,
+      "_kinds": {
+        "proc_rss_mb": "measured",
+        "system_ram_used_mb": "measured"
+      },
+      "_units": {
+        "proc_rss_mb": "MB",
+        "system_ram_used_mb": "MB"
+      },
+      "system_ram_used_mb": 13722.71875
+    },
+    "oom_events": 0,
+    "_kinds": {
+      "oom_events": "measured"
+    },
+    "oom_note": "counts MemoryError / CUDA out-of-memory exceptions seen by the runner; OS-level OOM kills are not observable"
+  },
+  "ram_footprint_mb": 616.140625
+}

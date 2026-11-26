@@ -1,0 +1,131 @@
+{
+  "session_id": "20261105T083031Z_c8239c",
+  "schema_version": "1.0",
+  "status": "completed",
+  "started_utc": "2026-11-05T08:30:31.652244+00:00",
+  "started_local": "2026-11-05T15:30:31.652244+07:00",
+  "timezone": "SE Asia Standard Time",
+  "duration_s": 1054.7119547,
+  "application_version": "0.2.0",
+  "git": {
+    "commit": null,
+    "_unavailable": {
+      "commit": "project directory is not a git repository"
+    }
+  },
+  "models_configured": 4,
+  "models_tested": 4,
+  "executions": {
+    "measured_executions": 24,
+    "successful": 24,
+    "failed": 0,
+    "skipped": 0,
+    "warmup_executions": 4
+  },
+  "lifecycle": [
+    {
+      "stage": "initialization",
+      "status": "success",
+      "duration_s": 0.0042299,
+      "start_offset_s": 1.25e-05,
+      "error": null
+    },
+    {
+      "stage": "environment_detection",
+      "status": "success",
+      "duration_s": 5.942959,
+      "start_offset_s": 0.0042657,
+      "error": null
+    },
+    {
+      "stage": "input_inspection",
+      "status": "success",
+      "duration_s": 0.7742839,
+      "start_offset_s": 5.9472497,
+      "error": null
+    },
+    {
+      "stage": "metric_aggregation",
+      "status": "success",
+      "duration_s": 0.0341372,
+      "start_offset_s": 1051.6462025,
+      "error": null
+    },
+    {
+      "stage": "model_comparison",
+      "status": "success",
+      "duration_s": 3.66e-05,
+      "start_offset_s": 1051.6803561,
+      "error": null
+    },
+    {
+      "stage": "report_generation",
+      "status": "success",
+      "duration_s": 2.8181981,
+      "start_offset_s": 1051.8936748,
+      "error": null
+    }
+  ],
+  "timing_boundaries": {
+    "clock": "time.perf_counter_ns (monotonic, high resolution)",
+    "synchronisation": "adapter.synchronize() before and after each timed stage (torch.cuda.synchronize for CUDA)",
+    "pipeline_time": "preprocessing + inference + post_processing (incl. WAV encoding)",
+    "excluded_from_pipeline": [
+      "disk read of the input file",
+      "resource sampling",
+      "output validation",
+      "quality evaluation"
+    ],
+    "pipeline_incl_load": "pipeline_excl_load + model_loading + model_initialization (one-off, warm-up excluded, attributed in full)",
+    "rtf": "inference_time / input_audio_duration",
+    "throughput": "input_audio_duration / inference_time (x real time)",
+    "e2e_rtf": "pipeline_time / input_audio_duration (excl_load and incl_load variants)"
+  },
+  "monitoring": {
+    "capabilities": {
+      "cpu_utilization": {
+        "supported": true
+      },
+      "per_core_utilization": {
+        "supported": true
+      },
+      "cpu_time": {
+        "supported": true
+      },
+      "cpu_frequency": {
+        "supported": true
+      },
+      "ram": {
+        "supported": true
+      },
+      "gpu": {
+        "supported": false,
+        "reason": "nvidia-smi not found (no NVIDIA GPU/driver)"
+      },
+      "cpu_temperature": {
+        "supported": false,
+        "reason": "no OS-exposed CPU temperature sensor (psutil.sensors_temperatures unsupported on this OS/hardware)"
+      },
+      "system_temperature": {
+        "supported": false,
+        "reason": "no OS-exposed CPU temperature sensor (psutil.sensors_temperatures unsupported on this OS/hardware)"
+      },
+      "power_consumption": {
+        "supported": false,
+        "reason": "no portable power counter (RAPL / vendor SDK not accessed)"
+      },
+      "thermal_throttling": {
+        "supported": false,
+        "reason": "no throttle flag exposed; only CPU frequency samples (cpu_freq_mhz) are recorded as an indirect indicator"
+      }
+    },
+    "overhead": {
+      "configured_interval_s": 0.25,
+      "mean_actual_interval_s": 0.26964729184305736,
+      "sampling_thread_cpu_s": 15.890625,
+      "sampling_thread_cpu_fraction_of_one_core": 0.015209404281257551,
+      "n_samples": 4319
+    },
+    "epoch_start_utc": "2026-11-05T08:30:38.384545+00:00"
+  }
+}

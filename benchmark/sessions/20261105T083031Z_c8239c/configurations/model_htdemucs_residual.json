@@ -1,0 +1,107 @@
+{
+  "label": "htdemucs/residual",
+  "adapter": "demucs",
+  "params": {
+    "model": "htdemucs",
+    "method": "residual"
+  },
+  "rss_before_load_mb": 583.1796875,
+  "stages": {
+    "model_loading": {
+      "name": "model_loading",
+      "status": "success",
+      "error": null,
+      "duration_s": 1.5359191,
+      "start_ns": 107731530324800,
+      "end_ns": 107733066243900,
+      "sub_durations_s": {
+        "model_loading": 1.5213733,
+        "model_initialization": 0.0144176
+      },
+      "sub_unavailable": {},
+      "info": {},
+      "n_chunks": 0,
+      "start_offset_s": 188.1392477
+    },
+    "model_warmup": {
+      "name": "model_warmup",
+      "status": "success",
+      "error": null,
+      "duration_s": 6.4033311,
+      "start_ns": 107733348362200,
+      "end_ns": 107739751693300,
+      "sub_durations_s": {
+        "model_warmup": 6.4008874
+      },
+      "sub_unavailable": {},
+      "info": {},
+      "n_chunks": 0,
+      "start_offset_s": 189.9572851
+    }
+  },
+  "load_time_s": {
+    "value": 1.5357909,
+    "kind": "measured",
+    "unit": "s",
+    "definition": "model_loading + model_initialization"
+  },
+  "checkpoint_loading_memory_overhead_mb": {
+    "value": 36.9453125,
+    "kind": "measured",
+    "unit": "MB",
+    "note": "process RSS delta around load; allocator reuse can under-report"
+  },
+  "configuration": {
+    "model_name": "htdemucs",
+    "architecture": "HTDemucs",
+    "model_family": "Demucs (Meta AI)",
+    "model_variant": "single model",
+    "checkpoint_id": [
+      "955717e8.safetensors"
+    ],
+    "parameters": 41984456,
+    "trainable_parameters": 41984456,
+    "precision": "FP32",
+    "execution_device": "cpu",
+    "batch_size": 1,
+    "segment_size_s": 7.8,
+    "chunk_size_s": null,
+    "overlap": 0.25,
+    "shifts": 0,
+    "inference_passes": 1,
+    "output_stems": [
+      "drums",
+      "bass",
+      "other",
+      "vocals",
+      "instrumental"
+    ],
+    "output_channels": 2,
+    "model_specific": {
+      "method": "residual",
+      "native_sample_rate": 44100,
+      "split": true,
+      "sources": [
+        "drums",
+        "bass",
+        "other",
+        "vocals"
+      ]
+    },
+    "model_file_size_bytes": 84025440,
+    "checkpoint_sha256": {
+      "955717e8.safetensors": "d9fa14133cfcc034a6758923bb3a8ca9f8dfd0b582134643bbf83f72c17576dd"
+    },
+    "_unavailable": {
+      "chunk_size_s": "Demucs uses 'segment' (reported as segment_size_s); there is no separate chunk size"
+    }
+  },
+  "warmup_time_s": 6.4008874,
+  "runtime_used": {
+    "device": "cpu",
+    "threads": 4,
+    "precision": "FP32",
+    "backend": "PyTorch eager"
+  },
+  "status": "loaded"
+}

@@ -1,0 +1,7 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {"name": "separator", "runtimeExecutable": "python", "runtimeArgs": ["-m", "uvicorn", "separator.server:app", "--port", "8000"], "port": 8000},
+    {"name": "separator-dev", "runtimeExecutable": "python", "runtimeArgs": ["scripts/dev.py", "--port", "8011"], "port": 8011}
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "dataset": "SYNTHETIC fixture (plumbing smoke test only, not representative of real music)",
+  "hardware": {
+    "platform": "Windows-11-10.0.22621-SP0",
+    "cpu_count": 8,
+    "ram_gb": 15.7,
+    "cuda": false,
+    "gpu": null,
+    "torch": "2.14.1+cpu"
+  },
+  "aggregate": [
+    {
+      "config": {
+        "device": "auto",
+        "method": "direct",
+        "model": "htdemucs",
+        "overlap": 0.25,
+        "shifts": 0
+      },
+      "n_tracks": 2,
+      "inst_si_sdr": 7.231462727434771,
+      "inst_si_sdr_improvement": -0.10996845552072143,
+      "sir_db": 7.39848176035296,
+      "sar_db": 22.416915319333988,
+      "vocal_leak_reduction_db": 0.047022379852529106,
+      "vocal_gain_remaining": 0.9946035065582961,
+      "log_spectral_distance_db": 11.612260341644287,
+      "clipped_fraction": 0.0,
+      "P_instrument": 0.45249291844405864,
+      "P_vocal": 0.12409173567009149,
+      "P_artifact": 0.8736152553222332,
+      "Q": 0.4007208550048963,
+      "rtf": 1.2238402312499375,
+      "peak_vram_mb": 0.0,
+      "rejected": true,
+      "reject_reasons": [
+        "no positive instrumental SI-SDR improvement",
+        "vocal leakage reduced < 3.0 dB"
+      ],
+      "delta_vs_baseline": {
+        "inst_si_sdr": 0.0,
+        "vocal_leak_reduction_db": 0.0,
+        "Q": 0.0,
+        "rtf": 0.0
+      }
+    },
+    {
+      "config": {
+        "device": "auto",
+        "method": "residual",
+        "model": "htdemucs",
+        "overlap": 0.25,
+        "shifts": 0
+      },
+      "n_tracks": 2,
+      "inst_si_sdr": 7.302504040661974,
+      "inst_si_sdr_improvement": -0.03892714229351801,
+      "sir_db": 7.337106852543332,
+      "sar_db": 30.21981600887619,
+      "vocal_leak_reduction_db": -0.0022163808298749643,
+      "vocal_gain_remaining": 1.0002552023788924,
+      "log_spectral_distance_db": 9.622455596923828,
+      "clipped_fraction": 0.0,
+      "P_instrument": 0.522396432561939,
+      "P_vocal": 0.12228511420905552,
+      "P_artifact": 1.0,
+      "Q": 0.45399800625413894,
+      "rtf": 1.2238402312499375,
+      "peak_vram_mb": 0.0,
+      "rejected": true,
+      "reject_reasons": [
+        "no positive instrumental SI-SDR improvement",
+        "vocal leakage reduced < 3.0 dB"
+      ],
+      "delta_vs_baseline": {
+        "inst_si_sdr": 0.07104131322720342,
+        "vocal_leak_reduction_db": -0.04923876068240407,
+        "Q": 0.05327715124924265,
+        "rtf": 0.0
+      }
+    }
+  ],
+  "winner": null
+}

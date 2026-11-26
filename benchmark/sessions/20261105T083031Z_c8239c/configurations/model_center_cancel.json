@@ -1,0 +1,90 @@
+{
+  "label": "center_cancel",
+  "adapter": "center_cancel",
+  "params": {},
+  "rss_before_load_mb": 1008.74609375,
+  "stages": {
+    "model_loading": {
+      "name": "model_loading",
+      "status": "success",
+      "error": null,
+      "duration_s": 3.13e-05,
+      "start_ns": 108583928170800,
+      "end_ns": 108583928202100,
+      "sub_durations_s": {
+        "model_loading": 2.5e-06,
+        "model_initialization": 7e-07
+      },
+      "sub_unavailable": {},
+      "info": {},
+      "n_chunks": 0,
+      "start_offset_s": 1040.5370937
+    },
+    "model_warmup": {
+      "name": "model_warmup",
+      "status": "success",
+      "error": null,
+      "duration_s": 4.4e-06,
+      "start_ns": 108583949683600,
+      "end_ns": 108583949688000,
+      "sub_durations_s": {},
+      "sub_unavailable": {
+        "model_warmup": "adapter defines no warm-up"
+      },
+      "info": {},
+      "n_chunks": 0,
+      "start_offset_s": 1040.5586065
+    }
+  },
+  "load_time_s": {
+    "value": 3.2000000000000003e-06,
+    "kind": "measured",
+    "unit": "s",
+    "definition": "model_loading + model_initialization"
+  },
+  "checkpoint_loading_memory_overhead_mb": {
+    "value": 0.0,
+    "kind": "measured",
+    "unit": "MB",
+    "note": "process RSS delta around load; allocator reuse can under-report"
+  },
+  "configuration": {
+    "model_name": "center_cancel",
+    "architecture": "mid/side centre-channel cancellation (signal processing)",
+    "model_family": "classical DSP",
+    "model_variant": "L-R",
+    "checkpoint_id": null,
+    "checkpoint_sha256": null,
+    "parameters": 0,
+    "trainable_parameters": 0,
+    "model_file_size_bytes": null,
+    "precision": "FP32",
+    "execution_device": "cpu",
+    "batch_size": 1,
+    "segment_size_s": 10.0,
+    "chunk_size_s": 10.0,
+    "overlap": 0.0,
+    "shifts": 0,
+    "inference_passes": 1,
+    "output_stems": [
+      "instrumental",
+      "vocals"
+    ],
+    "output_channels": 2,
+    "model_specific": {
+      "chunk_s": 10.0
+    },
+    "_unavailable": {
+      "checkpoint_id": "no checkpoint: signal-processing baseline",
+      "checkpoint_sha256": "no checkpoint",
+      "model_file_size_bytes": "no model file"
+    }
+  },
+  "warmup_time_s": null,
+  "runtime_used": {
+    "device": "cpu",
+    "threads": null,
+    "precision": null
+  },
+  "status": "loaded"
+}

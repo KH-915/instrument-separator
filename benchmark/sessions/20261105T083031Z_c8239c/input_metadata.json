@@ -1,0 +1,164 @@
+{
+  "AM Contra - Heart Peripheral": {
+    "input_id": "AM Contra - Heart Peripheral",
+    "excerpt": {
+      "offset_s": 30.0,
+      "duration_s": 20.0,
+      "source_file": "data\\musdb18hq\\test\\AM Contra - Heart Peripheral\\mixture.wav",
+      "source_sha256": "e0d5207f304fb466f8a93ce79011c8c52439476b64c34818c0944df65f4c9ede"
+    },
+    "file": {
+      "file_name": "mixture.wav",
+      "_kinds": {
+        "file_name": "measured",
+        "path": "measured",
+        "file_format": "measured",
+        "file_size_bytes": "measured",
+        "duration_s": "measured",
+        "frames": "measured",
+        "sample_rate": "measured",
+        "channels": "measured",
+        "encoding": "measured",
+        "bit_depth": "measured",
+        "peak_amplitude": "measured",
+        "rms_dbfs": "measured",
+        "clipped_sample_fraction": "measured",
+        "clipping_detected": "calculated",
+        "sha256": "measured"
+      },
+      "path": "benchmark\\sessions\\20261105T083031Z_c8239c\\inputs\\AM Contra - Heart Peripheral\\mixture.wav",
+      "file_format": "WAV",
+      "file_size_bytes": 3528044,
+      "_units": {
+        "file_size_bytes": "bytes",
+        "duration_s": "s",
+        "sample_rate": "Hz",
+        "rms_dbfs": "dBFS"
+      },
+      "duration_s": 20.0,
+      "frames": 882000,
+      "sample_rate": 44100,
+      "channels": 2,
+      "encoding": "PCM_16",
+      "bit_depth": 16,
+      "peak_amplitude": 0.6728515625,
+      "rms_dbfs": -19.005664221232664,
+      "clipped_sample_fraction": 0.0,
+      "clipping_detected": false,
+      "sha256": "1c9c7b6519fbdf1495063bee58c54e3a3192f64fbf054cc8bbae1cc2f4ee977f"
+    },
+    "raw_tensor": {
+      "shape": [
+        2,
+        882000
+      ],
+      "dtype": "float32",
+      "sample_rate": 44100,
+      "channel_layout": "stereo",
+      "memory_bytes": 7056000,
+      "memory_layout": "channels-first (channels, samples)"
+    },
+    "reference_alignment": {
+      "reference_dir": "benchmark\\sessions\\20261105T083031Z_c8239c\\inputs\\AM Contra - Heart Peripheral",
+      "_kinds": {
+        "reference_dir": "measured",
+        "stems_found": "measured",
+        "evaluated_sample_rate": "measured"
+      },
+      "stems_found": [
+        "bass",
+        "drums",
+        "instrumental",
+        "mixture",
+        "other",
+        "vocals"
+      ],
+      "evaluated_sample_rate": 44100,
+      "notes": [
+        "instrumental reference = drums + bass + other"
+      ]
+    },
+    "status": "ok"
+  },
+  "Al James - Schoolboy Facination": {
+    "input_id": "Al James - Schoolboy Facination",
+    "excerpt": {
+      "offset_s": 30.0,
+      "duration_s": 20.0,
+      "source_file": "data\\musdb18hq\\test\\Al James - Schoolboy Facination\\mixture.wav",
+      "source_sha256": "8eac63b82f0ed1acfed9d4f4eec6c51faa3b5d508aa7f4aca0e0cd0a5e0d7ad1"
+    },
+    "file": {
+      "file_name": "mixture.wav",
+      "_kinds": {
+        "file_name": "measured",
+        "path": "measured",
+        "file_format": "measured",
+        "file_size_bytes": "measured",
+        "duration_s": "measured",
+        "frames": "measured",
+        "sample_rate": "measured",
+        "channels": "measured",
+        "encoding": "measured",
+        "bit_depth": "measured",
+        "peak_amplitude": "measured",
+        "rms_dbfs": "measured",
+        "clipped_sample_fraction": "measured",
+        "clipping_detected": "calculated",
+        "sha256": "measured"
+      },
+      "path": "benchmark\\sessions\\20261105T083031Z_c8239c\\inputs\\Al James - Schoolboy Facination\\mixture.wav",
+      "file_format": "WAV",
+      "file_size_bytes": 3528044,
+      "_units": {
+        "file_size_bytes": "bytes",
+        "duration_s": "s",
+        "sample_rate": "Hz",
+        "rms_dbfs": "dBFS"
+      },
+      "duration_s": 20.0,
+      "frames": 882000,
+      "sample_rate": 44100,
+      "channels": 2,
+      "encoding": "PCM_16",
+      "bit_depth": 16,
+      "peak_amplitude": 0.7972412109375,
+      "rms_dbfs": -19.07914193075548,
+      "clipped_sample_fraction": 0.0,
+      "clipping_detected": false,
+      "sha256": "39de86abad6b17e3bc6e9a50aeaf47b88e07c5e61b47f9380250f21ded1d3252"
+    },
+    "raw_tensor": {
+      "shape": [
+        2,
+        882000
+      ],
+      "dtype": "float32",
+      "sample_rate": 44100,
+      "channel_layout": "stereo",
+      "memory_bytes": 7056000,
+      "memory_layout": "channels-first (channels, samples)"
+    },
+    "reference_alignment": {
+      "reference_dir": "benchmark\\sessions\\20261105T083031Z_c8239c\\inputs\\Al James - Schoolboy Facination",
+      "_kinds": {
+        "reference_dir": "measured",
+        "stems_found": "measured",
+        "evaluated_sample_rate": "measured"
+      },
+      "stems_found": [
+        "bass",
+        "drums",
+        "instrumental",
+        "mixture",
+        "other",
+        "vocals"
+      ],
+      "evaluated_sample_rate": 44100,
+      "notes": [
+        "instrumental reference = drums + bass + other"
+      ]
+    },
+    "status": "ok"
+  }
+}

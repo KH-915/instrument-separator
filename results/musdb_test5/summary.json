@@ -1,0 +1,150 @@
+{
+  "dataset": "MUSDB18-HQ (test split), first 5 tracks, 30.0s excerpts",
+  "hardware": {
+    "platform": "Windows-11-10.0.22621-SP0",
+    "cpu_count": 8,
+    "ram_gb": 15.7,
+    "cuda": false,
+    "gpu": null,
+    "torch": "2.14.1+cpu"
+  },
+  "aggregate": [
+    {
+      "config": {
+        "device": "auto",
+        "method": "direct",
+        "model": "htdemucs",
+        "overlap": 0.25,
+        "shifts": 0
+      },
+      "n_tracks": 5,
+      "inst_si_sdr": 18.56665888046315,
+      "inst_si_sdr_improvement": 11.888656794252901,
+      "sir_db": 31.359190530252732,
+      "sar_db": 18.955761620007966,
+      "vocal_leak_reduction_db": 24.895261507992217,
+      "vocal_gain_remaining": 0.07171613931823091,
+      "log_spectral_distance_db": 4.483794927597046,
+      "clipped_fraction": 0.0,
+      "P_instrument": 0.8969169877096934,
+      "P_vocal": 0.8621582421430215,
+      "P_artifact": 0.8159293603334661,
+      "Q": 0.8726032826549242,
+      "rtf": 0.8938538553333395,
+      "peak_vram_mb": 0.0,
+      "rejected": false,
+      "reject_reasons": [],
+      "delta_vs_baseline": {
+        "inst_si_sdr": 0.0,
+        "vocal_leak_reduction_db": 0.0,
+        "Q": 0.0,
+        "rtf": 0.0
+      }
+    },
+    {
+      "config": {
+        "device": "auto",
+        "method": "residual",
+        "model": "htdemucs",
+        "overlap": 0.25,
+        "shifts": 0
+      },
+      "n_tracks": 5,
+      "inst_si_sdr": 19.012497105791546,
+      "inst_si_sdr_improvement": 12.334495019581295,
+      "sir_db": 31.16009173751359,
+      "sar_db": 19.442203511488668,
+      "vocal_leak_reduction_db": 24.6535204788046,
+      "vocal_gain_remaining": 0.07399046943740431,
+      "log_spectral_distance_db": 3.2442180156707763,
+      "clipped_fraction": 0.0,
+      "P_instrument": 0.9270941614050733,
+      "P_vocal": 0.8551411160627056,
+      "P_artifact": 0.8240367251914777,
+      "Q": 0.8864519801032053,
+      "rtf": 0.8938538553333395,
+      "peak_vram_mb": 0.0,
+      "rejected": false,
+      "reject_reasons": [],
+      "delta_vs_baseline": {
+        "inst_si_sdr": 0.44583822532839434,
+        "vocal_leak_reduction_db": -0.2417410291876152,
+        "Q": 0.0138486974482811,
+        "rtf": 0.0
+      }
+    },
+    {
+      "config": {
+        "device": "auto",
+        "method": "direct",
+        "model": "htdemucs_ft",
+        "overlap": 0.25,
+        "shifts": 0
+      },
+      "n_tracks": 5,
+      "inst_si_sdr": 17.324380399902378,
+      "inst_si_sdr_improvement": 10.646378313692129,
+      "sir_db": 32.48704774172468,
+      "sar_db": 17.57960370342555,
+      "vocal_leak_reduction_db": 26.063818459513822,
+      "vocal_gain_remaining": 0.06163480414822875,
+      "log_spectral_distance_db": 4.5950110912322994,
+      "clipped_fraction": 0.0,
+      "P_instrument": 0.8782387621724131,
+      "P_vocal": 0.8842948899004963,
+      "P_artifact": 0.7929933950570925,
+      "Q": 0.8675716018099443,
+      "rtf": 3.596161124666735,
+      "peak_vram_mb": 0.0,
+      "rejected": true,
+      "reject_reasons": [
+        "instrumental SI-SDR dropped > 1.0 dB vs baseline"
+      ],
+      "delta_vs_baseline": {
+        "inst_si_sdr": -1.242278480560774,
+        "vocal_leak_reduction_db": 1.1685569515216052,
+        "Q": -0.005031680844979847,
+        "rtf": 2.702307269333396
+      }
+    },
+    {
+      "config": {
+        "device": "auto",
+        "method": "residual",
+        "model": "htdemucs_ft",
+        "overlap": 0.25,
+        "shifts": 0
+      },
+      "n_tracks": 5,
+      "inst_si_sdr": 19.5652298270911,
+      "inst_si_sdr_improvement": 12.887227740880851,
+      "sir_db": 33.006667997244456,
+      "sar_db": 19.854963065817692,
+      "vocal_leak_reduction_db": 26.475398787722288,
+      "vocal_gain_remaining": 0.057593135073191394,
+      "log_spectral_distance_db": 3.1289265871047975,
+      "clipped_fraction": 0.0,
+      "P_instrument": 0.9356704516411825,
+      "P_vocal": 0.8955079162925843,
+      "P_artifact": 0.8309160510969615,
+      "Q": 0.9059004041875399,
+      "rtf": 3.596161124666735,
+      "peak_vram_mb": 0.0,
+      "rejected": false,
+      "reject_reasons": [],
+      "delta_vs_baseline": {
+        "inst_si_sdr": 0.9985709466279467,
+        "vocal_leak_reduction_db": 1.5801372797300708,
+        "Q": 0.03329712153261577,
+        "rtf": 2.702307269333396
+      }
+    }
+  ],
+  "winner": {
+    "device": "auto",
+    "method": "residual",
+    "model": "htdemucs_ft",
+    "overlap": 0.25,
+    "shifts": 0
+  }
+}

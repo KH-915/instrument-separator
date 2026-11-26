@@ -1,0 +1,52 @@
+/* Recreate view. Reuses app.css tokens (--border, --card, --mut, --acc …) and adds per-part colours. */
+:root { --rc-orig:#5b6477; --rc-drums:#c2410c; --rc-bass:#0f766e; --rc-other:#3b5bdb; --rc-vocals:#7a46c8; --rc-lane:#f4f5f8; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { --rc-orig:#8892a8; --rc-drums:#fb923c; --rc-bass:#2dd4bf; --rc-other:#7c93f5; --rc-vocals:#b48af0; --rc-lane:#1d2026; }
+}
+:root[data-theme="dark"] { --rc-orig:#8892a8; --rc-drums:#fb923c; --rc-bass:#2dd4bf; --rc-other:#7c93f5; --rc-vocals:#b48af0; --rc-lane:#1d2026; }
+
+.rc-parts { display:flex; flex-wrap:wrap; gap:8px 18px; margin:14px 0 0; padding:0; border:0; }
+.rc-parts legend { font-size:12px; color:var(--mut); margin-bottom:6px; padding:0; }
+.rc-parts label { display:flex; align-items:center; gap:6px; cursor:pointer; }
+.rc-parts input { accent-color:var(--acc); width:16px; height:16px; margin:0; }
+.rc-note { font-size:12px; color:var(--mut); margin:12px 0 0; max-width:760px; }
+.rc-missing { margin-top:12px; padding:10px 12px; border:1px solid var(--err); border-radius:8px; color:var(--err); font-size:13px; }
+.rc-missing code { font-size:12px; }
+
+.rc-dl { display:flex; flex-wrap:wrap; gap:10px; margin-top:16px; }
+.rc-dl a { display:inline-flex; align-items:center; gap:8px; height:36px; padding:0 14px; border-radius:8px; border:1px solid var(--acc); color:var(--acc); text-decoration:none; font-weight:500; }
+.rc-dl a.primary-link { background:var(--acc); color:var(--acc-fg); }
+.rc-dl svg { width:16px; height:16px; }
+
+.rc-tracks { position:relative; max-width:1096px; margin-top:16px; border:1px solid var(--border); border-radius:10px; overflow:hidden; background:var(--bg); }
+.rc-ruler, .rc-row { display:grid; grid-template-columns:180px 1fr; }
+.rc-ruler { height:28px; border-bottom:1px solid var(--border); font-size:11px; color:var(--mut); }
+.rc-ruler .lab { padding:0 12px; display:flex; align-items:center; gap:8px; }
+.rc-ruler .lab button { width:20px; height:20px; padding:0; border:0; border-radius:50%; background:var(--acc); color:var(--acc-fg); display:grid; place-items:center; }
+.rc-ruler .lab button:disabled { opacity:.45; cursor:default; }
+.rc-ruler .lab svg { width:11px; height:11px; fill:currentColor; stroke:none; }
+#rc-ticks { position:relative; }
+#rc-ticks span { position:absolute; top:8px; }
+#rc-ticks span::before { content:""; position:absolute; left:-4px; top:-8px; height:28px; border-left:1px solid var(--border); }
+.rc-row { height:84px; grid-template-rows:minmax(0,1fr); overflow:hidden; border-bottom:1px solid var(--border); }
+.rc-row:last-child { border-bottom:0; }
+.rc-th { padding:8px 12px; display:flex; flex-direction:column; gap:2px; border-left:4px solid var(--rc-orig); background:var(--card); min-width:0; }
+.rc-row[data-k="drums"] .rc-th { border-left-color:var(--rc-drums); } .rc-row[data-k="bass"] .rc-th { border-left-color:var(--rc-bass); }
+.rc-row[data-k="other"] .rc-th { border-left-color:var(--rc-other); } .rc-row[data-k="vocals"] .rc-th { border-left-color:var(--rc-vocals); }
+.rc-top { display:flex; justify-content:space-between; align-items:center; gap:6px; }
+.rc-top b { font-size:13px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.rc-top a { color:var(--mut); display:grid; place-items:center; width:24px; height:24px; border-radius:6px; flex:none; }
+.rc-top a:hover { color:var(--acc); background:var(--nav-on); }
+.rc-th small { font-size:11px; color:var(--mut); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.rc-ctl { display:flex; align-items:center; gap:8px; margin-top:auto; }
+.rc-ctl input { flex:1; min-width:0; margin:0; accent-color:var(--acc); }
+.rc-mute { font-size:11px; padding:2px 8px; border-radius:5px; border:1px solid var(--border); background:none; color:var(--mut); }
+.rc-mute[aria-pressed="true"] { background:var(--nav-on); color:var(--fg); }
+.rc-lane { position:relative; cursor:pointer; background:var(--rc-lane); min-width:0; }
+.rc-lane canvas { width:100%; height:100%; display:block; }
+#rc-playhead { position:absolute; top:0; bottom:0; width:2px; background:var(--play, #7fc241); left:180px; pointer-events:none; }
+
+@media (max-width: 860px) {
+  .rc-ruler, .rc-row { grid-template-columns:120px 1fr; }
+  .rc-th { padding:6px 8px; } .rc-ctl input { display:none; }
+}

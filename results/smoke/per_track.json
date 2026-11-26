@@ -1,0 +1,234 @@
+[
+  {
+    "track": "synthetic_0",
+    "config": {
+      "model": "htdemucs",
+      "method": "direct",
+      "shifts": 0,
+      "overlap": 0.25,
+      "device": "auto"
+    },
+    "metrics": {
+      "inst_si_sdr": 7.237233302231756,
+      "inst_si_sdr_baseline_mixture": 7.345502330699329,
+      "inst_sdr": 7.252140225680595,
+      "reconstruction_error_db": -7.252140045166016,
+      "inst_si_sdr_improvement": -0.10826902846757314,
+      "sir_db": 7.41003960751942,
+      "sar_db": 22.217746702917616,
+      "sdr_bss_db": 7.243652467909245,
+      "vocal_leak_db": -7.418583202024195,
+      "vocal_gain": 0.9923595936513293,
+      "inst_gain": 0.9990168659259239,
+      "vocal_leak_baseline_db": -7.351964658351367,
+      "vocal_leak_reduction_db": 0.06661854367282771,
+      "sir_improvement_db": 0.058075439529521766,
+      "band_vocal_residual_db": {
+        "0-200Hz": -0.06661854804325935,
+        "200-800Hz": -0.06661854804325887,
+        "800-3000Hz": -0.06661854804325935,
+        "3000-8000Hz": -0.06661854804325985,
+        "8000-30000Hz": -0.0666185480432481
+      },
+      "q_peak": 0.5834300518035889,
+      "q_rms_dbfs": -17.299246365624168,
+      "q_clipped_fraction": 0.0,
+      "q_has_nan": false,
+      "q_stereo_corr": 0.9919580225170118,
+      "side_mid_ratio_est": 0.00420147692784667,
+      "side_mid_ratio_ref": 0.005398677662014961,
+      "side_mid_delta_db": -1.0888541261755598,
+      "log_spectral_distance_db": 11.568345069885254,
+      "transient_corr": 0.9948543720302448,
+      "score": {
+        "P_instrument": 0.46315501040436924,
+        "P_vocal": 0.12461096918653747,
+        "P_artifact": 0.8702957783819603,
+        "Q": 0.40573571117476676
+      },
+      "length_match": true
+    },
+    "perf": {
+      "inference_s": 9.375562299999729,
+      "audio_s": 8.0,
+      "rtf": 1.171945287499966,
+      "peak_vram_mb": 0.0,
+      "device": "cpu",
+      "cpu_percent_after_inference": 20.3
+    }
+  },
+  {
+    "track": "synthetic_0",
+    "config": {
+      "model": "htdemucs",
+      "method": "residual",
+      "shifts": 0,
+      "overlap": 0.25,
+      "device": "auto"
+    },
+    "metrics": {
+      "inst_si_sdr": 7.30555812959885,
+      "inst_si_sdr_baseline_mixture": 7.345502330699329,
+      "inst_sdr": 7.32286814981631,
+      "reconstruction_error_db": -7.322868347167969,
+      "inst_si_sdr_improvement": -0.03994420110047869,
+      "sir_db": 7.338943533390365,
+      "sar_db": 30.139098589504346,
+      "sdr_bss_db": 7.312029765028872,
+      "vocal_leak_db": -7.3498628371964,
+      "vocal_gain": 1.000242009879481,
+      "inst_gain": 0.998743658550061,
+      "vocal_leak_baseline_db": -7.351964658351367,
+      "vocal_leak_reduction_db": -0.002101821154966821,
+      "sir_improvement_db": -0.013020634599532954,
+      "band_vocal_residual_db": {
+        "0-200Hz": 0.002101816784538194,
+        "200-800Hz": 0.002101816784538194,
+        "800-3000Hz": 0.002101816784538194,
+        "3000-8000Hz": 0.0021018167845391574,
+        "8000-30000Hz": 0.002101816784527591
+      },
+      "q_peak": 0.5825774669647217,
+      "q_rms_dbfs": -17.312460194287503,
+      "q_clipped_fraction": 0.0,
+      "q_has_nan": false,
+      "q_stereo_corr": 0.991387848170897,
+      "side_mid_ratio_est": 0.004563118796795607,
+      "side_mid_ratio_ref": 0.005398677662014961,
+      "side_mid_delta_db": -0.7302562102525056,
+      "log_spectral_distance_db": 9.613251686096191,
+      "transient_corr": 0.9956459756928854,
+      "score": {
+        "P_instrument": 0.5227284316908171,
+        "P_vocal": 0.12231572555650609,
+        "P_artifact": 1.0,
+        "Q": 0.45417471979018564
+      },
+      "length_match": true
+    },
+    "perf": {
+      "inference_s": 9.375562299999729,
+      "audio_s": 8.0,
+      "rtf": 1.171945287499966,
+      "peak_vram_mb": 0.0,
+      "device": "cpu",
+      "cpu_percent_after_inference": 0.0
+    }
+  },
+  {
+    "track": "synthetic_1",
+    "config": {
+      "model": "htdemucs",
+      "method": "direct",
+      "shifts": 0,
+      "overlap": 0.25,
+      "device": "auto"
+    },
+    "metrics": {
+      "inst_si_sdr": 7.2256921526377855,
+      "inst_si_sdr_baseline_mixture": 7.337360035211655,
+      "inst_sdr": 7.223319025282185,
+      "reconstruction_error_db": -7.223319053649902,
+      "inst_si_sdr_improvement": -0.11166788257386973,
+      "sir_db": 7.3869239131865,
+      "sar_db": 22.61608393575036,
+      "sdr_bss_db": 7.23553813161568,
+      "vocal_leak_db": -7.374676843252862,
+      "vocal_gain": 0.996847419465263,
+      "inst_gain": 1.0014109905448736,
+      "vocal_leak_baseline_db": -7.347250627220632,
+      "vocal_leak_reduction_db": 0.0274262160322305,
+      "sir_improvement_db": 0.03967371442217438,
+      "band_vocal_residual_db": {
+        "0-200Hz": -0.02742622103623197,
+        "200-800Hz": -0.02742622103623391,
+        "800-3000Hz": -0.02742622103623391,
+        "3000-8000Hz": -0.027426221036233423,
+        "8000-30000Hz": -0.027426221036233423
+      },
+      "q_peak": 0.6010733842849731,
+      "q_rms_dbfs": -17.28506592002417,
+      "q_clipped_fraction": 0.0,
+      "q_has_nan": false,
+      "q_stereo_corr": 0.9991996120394919,
+      "side_mid_ratio_est": 0.00041886226972565055,
+      "side_mid_ratio_ref": 0.0005976766697131097,
+      "side_mid_delta_db": -1.5439503072889886,
+      "log_spectral_distance_db": 11.65617561340332,
+      "transient_corr": 0.9933915947319435,
+      "score": {
+        "P_instrument": 0.44183082648374805,
+        "P_vocal": 0.12357250215364551,
+        "P_artifact": 0.8769347322625061,
+        "Q": 0.3957059988350259
+      },
+      "length_match": true
+    },
+    "perf": {
+      "inference_s": 10.20588139999927,
+      "audio_s": 8.0,
+      "rtf": 1.2757351749999088,
+      "peak_vram_mb": 0.0,
+      "device": "cpu",
+      "cpu_percent_after_inference": 37.1
+    }
+  },
+  {
+    "track": "synthetic_1",
+    "config": {
+      "model": "htdemucs",
+      "method": "residual",
+      "shifts": 0,
+      "overlap": 0.25,
+      "device": "auto"
+    },
+    "metrics": {
+      "inst_si_sdr": 7.299449951725098,
+      "inst_si_sdr_baseline_mixture": 7.337360035211655,
+      "inst_sdr": 7.3189152377966495,
+      "reconstruction_error_db": -7.318915367126465,
+      "inst_si_sdr_improvement": -0.03791008348655733,
+      "sir_db": 7.3352701716962985,
+      "sar_db": 30.300533428248034,
+      "sdr_bss_db": 7.309353998710559,
+      "vocal_leak_db": -7.344919686715849,
+      "vocal_gain": 1.0002683948783035,
+      "inst_gain": 0.9988896753950895,
+      "vocal_leak_baseline_db": -7.347250627220632,
+      "vocal_leak_reduction_db": -0.0023309405047831078,
+      "sir_improvement_db": -0.011980027068027255,
+      "band_vocal_residual_db": {
+        "0-200Hz": 0.0023309355007829044,
+        "200-800Hz": 0.0023309355007819408,
+        "800-3000Hz": 0.0023309355007819408,
+        "3000-8000Hz": 0.0023309355007819408,
+        "8000-30000Hz": 0.0023309355007838685
+      },
+      "q_peak": 0.6021338701248169,
+      "q_rms_dbfs": -17.318684925998234,
+      "q_clipped_fraction": 0.0,
+      "q_has_nan": false,
+      "q_stereo_corr": 0.9990424796487835,
+      "side_mid_ratio_est": 0.0005052925553172827,
+      "side_mid_ratio_ref": 0.0005976766697131097,
+      "side_mid_delta_db": -0.7292339056361716,
+      "log_spectral_distance_db": 9.631659507751465,
+      "transient_corr": 0.9944930368914361,
+      "score": {
+        "P_instrument": 0.5220644334330611,
+        "P_vocal": 0.12225450286160497,
+        "P_artifact": 1.0,
+        "Q": 0.45382129271809224
+      },
+      "length_match": true
+    },
+    "perf": {
+      "inference_s": 10.20588139999927,
+      "audio_s": 8.0,
+      "rtf": 1.2757351749999088,
+      "peak_vram_mb": 0.0,
+      "device": "cpu",
+      "cpu_percent_after_inference": 0.0
+    }
+  }
+]
